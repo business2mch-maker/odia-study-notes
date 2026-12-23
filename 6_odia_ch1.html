@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body { font-family: sans-serif; margin: 12px; background: #ffffff; color: #222222; line-height: 1.6; }
+  .section { display: none; }
+</style>
+</head>
+<body>
+
+  <!-- SECTION 1: STUDY MATERIAL -->
+  <div id="notes" class="section">
+    <h3>୧. ଜନ୍ମଭୂମି (ପଦ୍ୟ) - ମଧୁସୂଦନ ରାଓ</h3>
+    <p>ଏଠାରେ ପାଠ୍ୟ ସାମଗ୍ରୀ / ସାରାଂଶ ଲେଖନ୍ତୁ।</p>
+  </div>
+
+  <!-- SECTION 2: Q&A -->
+  <div id="qa" class="section">
+    <h3>ପ୍ରଶ୍ନୋତ୍ତର</h3>
+    <p><b>ପ୍ର:</b> ଜନ୍ମଭୂମି କବିତାର କବି କିଏ?<br><b>ଉ:</b> ମଧୁସୂଦନ ରାଓ।</p>
+  </div>
+
+  <!-- SECTION 3: EXTRA MATERIAL -->
+  <div id="extra" class="section">
+    <h3>ଅଧିକ ସାମଗ୍ରୀ</h3>
+    <p>ଏଠାରେ ଅତିରିକ୍ତ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ।</p>
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      var target = document.getElementById(id);
+      if (target) target.style.display = 'block';
+    }
+    showSection('notes');
+  </script>
+
+</body>
+</html>
