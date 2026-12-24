@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୧୧. ଚେତକର ବୀରତା — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ଚେତକର ବୀରତା।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ମେୱାଡ଼ର ବୀର ରାଜା ମହାରାଣା ପ୍ରତାପଙ୍କ ପ୍ରିୟ ଘୋଡ଼ା ‘ଚେତକ’ର ଅସାଧାରଣ ସାହସ, ବୁଦ୍ଧିମତା, ପ୍ରଭୁଭକ୍ତି ଏବଂ ହଳଦୀଘାଟୀ ଯୁଦ୍ଧରେ ତାର ସର୍ବୋଚ୍ଚ ବଳିଦାନ।</li>
+      </ul>
+
+      <div class="heading green">🟢 ପାଠର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ଚେତକ ଥିଲା ମହାରାଣା ପ୍ରତାପଙ୍କର ଅତ୍ୟନ୍ତ ପ୍ରିୟ ଓ ବିଶ୍ୱସ୍ତ ଘୋଡ଼ା। ସେ କେବଳ ସୁନ୍ଦର ନ ଥିଲା, ଅତ୍ୟନ୍ତ ସାହସୀ, ଚଞ୍ଚଳ ଏବଂ ବୁଦ୍ଧିମାନ ମଧ୍ୟ ଥିଲା।</li>
+        <li>ହଳଦୀଘାଟୀ ଯୁଦ୍ଧରେ ମହାରାଣା ପ୍ରତାପ ଚେତକ ଉପରେ ବସି ମୋଗଲ ସୈନ୍ୟମାନଙ୍କ ସହ ଭୀଷଣ ଯୁଦ୍ଧ କରିଥିଲେ।</li>
+        <li>ଯୁଦ୍ଧକ୍ଷେତ୍ରରେ ଚେତକ ବିଜୁଳି ବେଗରେ ଦୌଡ଼ି ମହାରାଣାଙ୍କୁ ଶତ୍ରୁ ସେନାପତି ମାନସିଂହଙ୍କ ହାତୀ ନିକଟରେ ପହଞ୍ଚାଇ ଦେଇଥିଲା।</li>
+        <li>ସେହି ସମୟରେ ଗୋଟିଏ ଗୋଡ଼ରେ ଗଭୀର ଆଘାତ ଲାଗିବା ସତ୍ତ୍ୱେ ଚେତକ ଅଦମ୍ୟ ସାହସ ଦେଖାଇ ମହାରାଣାଙ୍କୁ ସୁରକ୍ଷିତ ସ୍ଥାନକୁ ନେଇଯାଇଥିଲା।</li>
+        <li>ଶେଷରେ ଏକ ବଡ଼ ନାଳ (ଝରଣା) ଡେଇଁ ମହାରାଣାଙ୍କ ଜୀବନ ରକ୍ଷା କରି ଚେତକ ନିଜର ପ୍ରାଣତ୍ୟାଗ କରିଥିଲା। ତାର ବୀରତା ଓ ପ୍ରଭୁଭକ୍ତି ଇତିହାସରେ ଚିରସ୍ମରଣୀୟ ହୋଇ ରହିଛି।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ବୀରତା</td><td>ସାହସ, ଶୌର୍ଯ୍ୟ</td></tr>
+        <tr><td>ପ୍ରଭୁଭକ୍ତି</td><td>ନିଜର ମାଲିକ ବା ରାଜାଙ୍କ ପ୍ରତି ଅତୁଟ ଭକ୍ତି ଓ ବିଶ୍ୱାସ</td></tr>
+        <tr><td>ରଣକ୍ଷେତ୍ର</td><td>ଯୁଦ୍ଧଭୂମି</td></tr>
+        <tr><td>ଅଦମ୍ୟ</td><td>ଯାହାକୁ ଦମନ କରିହୁଏ ନାହିଁ</td></tr>
+        <tr><td>ବଳିଦାନ</td><td>ମହାନ୍ ଉଦ୍ଦେଶ୍ୟରେ ପ୍ରାଣତ୍ୟାଗ</td></tr>
+        <tr><td>ଚିରସ୍ମରଣୀୟ</td><td>ଯାହା ସର୍ବଦା ମନେ ରହିବ</td></tr>
+        <tr><td>ସୁରକ୍ଷିତ</td><td>ବିପଦମୁକ୍ତ, ନିରାପଦ</td></tr>
+        <tr><td>କ୍ଷତବିକ୍ଷତ</td><td>ଆଘାତପ୍ରାପ୍ତ, କ୍ଷତ ହୋଇଥିବା</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2:
