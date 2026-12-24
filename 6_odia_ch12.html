@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୧୨. ଭ୍ରମରକାରୀର ପତ୍ର — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ଭ୍ରମରକାରୀର ପତ୍ର।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ଭ୍ରମଣର ଅନୁଭୂତି, ପ୍ରକୃତିର ସୌନ୍ଦର୍ଯ୍ୟ, ବିଭିନ୍ନ ସ୍ଥାନର ଐତିହ୍ୟ ଓ ସଂସ୍କୃତି ଏବଂ ପତ୍ର ମାଧ୍ୟମରେ ନିଜର ଭାବନା ଓ ଅନୁଭବ ପ୍ରକାଶ କରିବାର କଳା।</li>
+      </ul>
+
+      <div class="heading green">🟢 ପାଠର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ଏହି ପାଠଟି ଏକ ପତ୍ର (ଚିଠି) ଆକାରରେ ଲେଖାଯାଇଛି, ଯେଉଁଥିରେ ଭ୍ରମଣକାରୀ ନିଜର ଭ୍ରମଣ ଅନୁଭୂତିକୁ ଅତି ସୁନ୍ଦର ଭାବରେ ବର୍ଣ୍ଣନା କରିଛନ୍ତି।</li>
+        <li>ଭ୍ରମଣ ଦ୍ୱାରା ମଣିଷର ଜ୍ଞାନ ବୃଦ୍ଧି ହୁଏ ଏବଂ ନୂଆ ନୂଆ ସ୍ଥାନ, ଲୋକ, ଭାଷା ଓ ସଂସ୍କୃତି ବିଷୟରେ ଜାଣିବାକୁ ମିଳେ।</li>
+        <li>ପତ୍ରଟିରେ ପ୍ରାକୃତିକ ସୌନ୍ଦର୍ଯ୍ୟ, ଐତିହାସିକ କୀର୍ତ୍ତିରାଜି ଏବଂ ସ୍ଥାନୀୟ ଲୋକଙ୍କର ଆତିଥେୟତା ଓ ସରଳ ଜୀବନଯାପନର ଚିତ୍ର ଫୁଟିଉଠିଛି।</li>
+        <li>ପତ୍ର ଲେଖିବା ଦ୍ୱାରା ଦୂରରେ ଥିବା ପ୍ରିୟଜନଙ୍କ ସହ ନିଜର ଆନନ୍ଦ ଓ ଅନୁଭବ ବାଣ୍ଟି ହୁଏ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ଭ୍ରମଣକାରୀ</td><td>ବିଭିନ୍ନ ସ୍ଥାନ ବୁଲି ଦେଖୁଥିବା ବ୍ୟକ୍ତି</td></tr>
+        <tr><td>ପତ୍ର</td><td>ଚିଠି</td></tr>
+        <tr><td>ଅନୁଭୂତି</td><td>ନିଜେ ଦେଖି ବା ଅନୁଭବ କରି ପାଇଥିବା ଜ୍ଞାନ</td></tr>
+        <tr><td>ଐତିହାସିକ</td><td>ଇତିହାସ ସମ୍ବନ୍ଧୀୟ</td></tr>
+        <tr><td>କୀର୍ତ୍ତିରାଜି</td><td>ପ୍ରାଚୀନ ମହାନ୍ ନିର୍ମାଣ ଓ ସ୍ମାରକୀ</td></tr>
+        <tr><td>ସୌନ୍ଦର୍ଯ୍ୟ</td><td>ସୁନ୍ଦରତା</td></tr>
+        <tr><td>ଆତିଥେୟତା</td><td>ଅତିଥିଙ୍କର ଭଲ ସେବା ଓ ସତ୍କାର</td></tr>
+        <tr><td>ସଂସ୍କୃତି</td><td>ପରମ୍ପରା, ଆଚାରବିଚାର ଓ କଳା</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: ‘ଭ୍ରମରକାରୀ’ ବା ‘ଭ୍ରମଣକାରୀ’ କାହାକୁ କୁହାଯାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଯିଏ ବିଭିନ୍ନ ନୂଆ ନୂଆ ସ୍ଥାନ ବୁଲି ଦେଖନ୍ତି, ତାଙ୍କୁ ଭ୍ରମଣକାରୀ କୁହାଯାଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ଏହି ପାଠଟି କେଉଁ ଶୈଳୀରେ ଲେଖାଯାଇଛି?</div>
+        <div class="a-text"><b>ଉ:</b> ପତ୍ର (ଚିଠି) ଶୈଳୀରେ ଲେଖାଯାଇଛି।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: ଭ୍ରମଣ ଦ୍ୱାରା ମଣିଷର କ’ଣ ବୃଦ୍ଧି ହୁଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଜ୍ଞାନ, ଅନୁଭୂତି ଏବଂ ଦୃଷ୍ଟିକୋଣର ବିସ୍ତାର ହୁଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: ‘ଆତିଥେୟତା’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> ଅତିଥିଙ୍କର ଆଦର, ସେବା ଓ ସତ୍କାର।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ଭ୍ରମଣ କରିବା କାହିଁକି ଆବଶ୍ୟକ?</div>
+        <div class="a-text"><b>ଉ:</b> କେବଳ ବହି ପଢ଼ିଲେ ଯାହା ଶିଖି ହୁଏ ନାହିଁ, ଭ୍ରମଣ କଲେ ତାହା ପ୍ରତ୍ୟକ୍ଷ ଭାବରେ ଦେଖି ଓ ଅନୁଭବ କରି ଶିଖି ହୁଏ। ଭ୍ରମଣ ଦ୍ୱାରା ଦେଶର ପ୍ରାକୃତିକ ସୌନ୍ଦର୍ଯ୍ୟ, ଇତିହାସ, ସଂସ୍କୃତି ଏବଂ ବିଭିନ୍ନ ଲୋକଙ୍କ ଜୀବନଶୈଳୀ ବିଷୟରେ ଜ୍ଞାନ ବଢ଼େ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ପତ୍ର ମାଧ୍ୟମରେ ଅନୁଭୂତି ବାଣ୍ଟିବାର ଉପକାରିତା କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> ପତ୍ର ମାଧ୍ୟମରେ ଆମେ ଦୂରରେ ଥିବା ବନ୍ଧୁ ଓ ପରିବାର ଲୋକଙ୍କ ସହ ନିଜର ଆନନ୍ଦ, ଅଭିଜ୍ଞତା ଓ ନୂଆ ଶିକ୍ଷା ବାଣ୍ଟିପାରିବା। ଏହାସହ ଆମର ଲେଖିବା ଶୈଳୀ ଓ ଭାଷାଜ୍ଞାନ ମଧ୍ୟ ଉନ୍ନତ ହୁଏ।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. ‘ପତ୍ର’ ଶବ୍ଦର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ବହି &nbsp; (ଖ) ଚିଠି<br>
+        (ଗ) କଲମ &nbsp; (ଘ) ଖାତା
+      </div>
+      <div class="mcq-box">
+        <b>୨. ଭ୍ରମଣ ଦ୍ୱାରା ଆମର କ’ଣ ବଢ଼ିଥାଏ?</b><br>
+        (କ) ଜ୍ଞାନ ଓ ଅନୁଭୂତି &nbsp; (ଖ) ଅଳସୁଆମି<br>
+        (ଗ) କ୍ରୋଧ &nbsp; (ଘ) ଭୟ
+      </div>
+      <div class="mcq-box">
+        <b>୩. ‘ସୌନ୍ଦର୍ଯ୍ୟ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ସୁନ୍ଦରତା &nbsp; (ଖ) ଅସୌନ୍ଦର୍ଯ୍ୟ / କଦର୍ଯ୍ୟତା<br>
+        (ଗ) ମଧୁରତା &nbsp; (ଘ) ଉଜ୍ଜ୍ୱଳତା
+      </div>
+      <div class="mcq-box">
+        <b>୪. ଅତିଥିଙ୍କର ଭଲ ସେବା ଓ ସତ୍କାରକୁ କ’ଣ କୁହାଯାଏ?</b><br>
+        (କ) ଆତିଥେୟତା &nbsp; (ଖ) ବିବେକ<br>
+        (ଗ) ଧୈର୍ଯ୍ୟ &nbsp; (ଘ) ପରିଶ୍ରମ
+      </div>
+
+      <div class="heading green">🔹 ବିପରୀତ ଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ସୁନ୍ଦର</b> × ଅସୁନ୍ଦର / କଦର୍ଯ୍ୟ &nbsp;|&nbsp; <b>ଜ୍ଞାନ</b> × ଅଜ୍ଞାନ</li>
+        <li><b>ନୂଆ</b> × ପୁରୁଣା &nbsp;|&nbsp; <b>ଆନନ୍ଦ</b> × ବିଷାଦ</li>
+        <li><b>ଦୂର</b> × ନିକଟ &nbsp;|&nbsp; <b>ଭଲ</b> × ମନ୍ଦ</li>
+      </ul>
+
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
+      <ul class="notes-list">
+        <li>୧. (ଖ) ଚିଠି</li>
+        <li>୨. (କ) ଜ୍ଞାନ ଓ ଅନୁଭୂତି</li>
+        <li>୩. (ଖ) ଅସୌନ୍ଦର୍ଯ୍ୟ / କଦର୍ଯ୍ୟତା</li>
+        <li>୪. (କ) ଆତିଥେୟତା</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      var target = document.getElementById(id);
+      if (target) target.style.display = 'block';
+    }
+
+    var currentSize = 16;
+    function changeFont(delta) {
+      currentSize = Math.min(26, Math.max(12, currentSize + delta));
+      document.body.style.fontSize = currentSize + 'px';
+    }
+
+    showSection('notes');
+  </script>
+
+</body>
+</html>
