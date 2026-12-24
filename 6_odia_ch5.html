@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* Quote box */
+  .quote-box {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 8px 12px;
+    margin: 8px 0;
+    font-style: italic;
+    line-height: 1.7;
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୫. ନୀତି ବଚନ (ପଦ୍ୟ) — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ନୀତି ବଚନ।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ମଣିଷ ଜୀବନରେ ସତ୍‌ଚରିତ୍ର, ବିଦ୍ୟା, ସତ୍ୟବାଦିତା, ଗୁରୁଜନଙ୍କ ପ୍ରତି ଭକ୍ତି, ପରୋପକାର ଏବଂ ସତ୍‌ସଙ୍ଗର ମହତ୍ତ୍ୱ।</li>
+      </ul>
+
+      <div class="heading green">🟢 ପାଠର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ନୀତି ବଚନଗୁଡ଼ିକ ଆମକୁ ଭଲ ମଣିଷ ହେବା ଏବଂ ସଠିକ୍ ମାର୍ଗରେ ଚାଲିବା ପାଇଁ ଶିକ୍ଷା ଦିଅନ୍ତି।</li>
+        <li>ବିଦ୍ୟା ହେଉଛି ସର୍ବଶ୍ରେଷ୍ଠ ଧନ, ଯାହାକୁ କେହି ଚୋରି କରିପାରନ୍ତି ନାହିଁ କିମ୍ବା ବାଣ୍ଟିଲେ କମିଯାଏ ନାହିଁ।</li>
+        <li>ମାତା, ପିତା ଓ ଗୁରୁଜନଙ୍କୁ ସର୍ବଦା ଭକ୍ତି ଓ ସମ୍ମାନ କରିବା ଆମର ପରମ କର୍ତ୍ତବ୍ୟ।</li>
+        <li>ମିଠା କଥା ଓ ନମ୍ର ବ୍ୟବହାର ଦ୍ୱାରା ସମସ୍ତଙ୍କ ମନ ଜିଣି ହୁଏ, କିନ୍ତୁ କଟୁ କଥା ସମ୍ପର୍କ ଭାଙ୍ଗିଦିଏ।</li>
+        <li>ସତ୍‌ସଙ୍ଗ ମଣିଷକୁ ଉନ୍ନତ ଓ ମହାନ୍ କରେ, ଅପରପକ୍ଷରେ ଅସତ୍‌ସଙ୍ଗ ମଣିଷର ପତନ ଘଟାଏ।</li>
+        <li>ପରୋପକାର ଓ ଦୟା ହେଉଛି ପ୍ରକୃତ ଧର୍ମ; ଅନ୍ୟର ଉପକାର କରିବା ଦ୍ୱାରା ମନରେ ଶାନ୍ତି ଓ ଆନନ୍ଦ ମିଳେ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ନୀତି ବଚନ</td><td>ଉତ୍ତମ ଆଚରଣ ଓ ଶିକ୍ଷାପୂର୍ଣ୍ଣ କଥା</td></tr>
+        <tr><td>ସତ୍‌ଚରିତ୍ର</td><td>ଭଲ ସ୍ୱଭାବ ବା ଆଚରଣ</td></tr>
+        <tr><td>ପରୋପକାର</td><td>ଅନ୍ୟର ଉପକାର ବା ମଙ୍ଗଳ କରିବା</td></tr>
+        <tr><td>ସତ୍‌ସଙ୍ଗ</td><td>ଭଲ ଲୋକଙ୍କ ସହ ମିଳାମିଶା</td></tr>
+        <tr><td>କଟୁ</td><td>କଡ଼ା, ଅପ୍ରିୟ</td></tr>
+        <tr><td>ମଧୁର</td><td>ମିଠା, ପ୍ରିୟ</td></tr>
+        <tr><td>ନମ୍ର</td><td>ବିନୟୀ, ଶାନ୍ତ</td></tr>
+        <tr><td>ସମ୍ମାନ</td><td>ଆଦର, ଭକ୍ତି</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: ‘ନୀତି ବଚନ’ ଆମକୁ କ’ଣ ଶିଖାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଉତ୍ତମ ଆଚରଣ, ସତ୍ୟ, ନମ୍ରତା ଏବଂ ସଠିକ୍ ମାର୍ଗରେ ଚାଲିବାର ଶିକ୍ଷା ଦିଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ସର୍ବଶ୍ରେଷ୍ଠ ଧନ କିଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ବିଦ୍ୟା ହେଉଛି ସର୍ବଶ୍ରେଷ୍ଠ ଧନ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: କିପରି କଥା କହିଲେ ସମସ୍ତେ ଖୁସି ହୁଅନ୍ତି?</div>
+        <div class="a-text"><b>ଉ:</b> ମଧୁର ଓ ପ୍ରିୟ କଥା କହିଲେ ସମସ୍ତେ ଖୁସି ହୁଅନ୍ତି।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: ‘ପରୋପକାର’ ଶବ୍ଦର ଅର୍ଥ ଲେଖ।</div>
+        <div class="a-text"><b>ଉ:</b> ଅନ୍ୟର ଉପକାର ବା ମଙ୍ଗଳ କରିବା।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ବିଦ୍ୟାକୁ ଅନ୍ୟ ସବୁ ଧନଠାରୁ ଶ୍ରେଷ୍ଠ କାହିଁକି କୁହାଯାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଅନ୍ୟ ଧନ ଚୋରି ହୋଇପାରେ ବା ଖର୍ଚ୍ଚ କଲେ କମିଯାଏ, କିନ୍ତୁ ବିଦ୍ୟାକୁ କେହି ଚୋରି କରିପାର
