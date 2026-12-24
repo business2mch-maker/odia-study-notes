@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* Quote box */
+  .quote-box {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 8px 12px;
+    margin: 8px 0;
+    font-style: italic;
+    line-height: 1.7;
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୯. ଉଠିଲୁ ଏଡ଼େ ବେଗି କାହିଁକିରେ (ପଦ୍ୟ) — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ଉଠିଲୁ ଏଡ଼େ ବେଗି କାହିଁକିରେ।</li>
+        <li><b>କବି:</b> ବନମାଳୀ ଦାସ।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ଶ୍ରୀକୃଷ୍ଣଙ୍କ ପ୍ରତି ମାତା ଯଶୋଦାଙ୍କର ଅତୁଟ ବାଛଲ୍ୟ ମମତା, ସ୍ନେହ ଏବଂ ସକାଳୁ ଶୀଘ୍ର ଉଠିବା ନେଇ ମାଆଙ୍କ ବ୍ୟଗ୍ରତା ଓ ଆଦରର ସୁନ୍ଦର ବର୍ଣ୍ଣନା।</li>
+      </ul>
+
+      <div class="heading green">🟢 କବିତାର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ଏହି କବିତାରେ ମାତା ଯଶୋଦା ବାଳକ ଶ୍ରୀକୃଷ୍ଣଙ୍କୁ ସକାଳୁ ଏତେ ଶୀଘ୍ର (ବେଗି) ଉଠିପଡ଼ିଥିବାରୁ ସ୍ନେହରେ ପ୍ରଶ୍ନ କରୁଛନ୍ତି।</li>
+        <li>ମାଆ ଯଶୋଦା କହୁଛନ୍ତି ଯେ ରାତି ଏପର୍ଯ୍ୟନ୍ତ ସମ୍ପୂର୍ଣ୍ଣ ପାହିନାହିଁ, ଚାରିଆଡ଼େ ଅନ୍ଧାର ରହିଛି ଏବଂ କୌଣସି ପଶୁପକ୍ଷୀ ବା ଲୋକେ ଉଠିନାହାନ୍ତି।</li>
+        <li>କୃଷ୍ଣ ଅତି ଛୋଟ ଓ କୋମଳ ହୋଇଥିବାରୁ ତାଙ୍କ ନିଦ ଭାଙ୍ଗିଯିବା ଦେଖି ମାଆ ଚିନ୍ତିତ ହେଉଛନ୍ତି ଏବଂ ତାଙ୍କୁ ଆହୁରି କିଛି ସମୟ ଶୋଇପଡ଼ିବାକୁ କହୁଛନ୍ତି।</li>
+        <li>କବିତାଟିରେ ଓଡ଼ିଆ ପଲ୍ଲୀଜୀବନର ସକାଳର ପରିବେଶ ଏବଂ ମାଆ ଓ ପୁଅ ମଧ୍ୟରେ ଥିବା ଗଭୀର ସ୍ନେହ-ମମତା ଅତି ସରଳ ଓ ମଧୁର ଭାଷାରେ ପ୍ରକାଶ ପାଇଛି।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ବେଗି</td><td>ଶୀଘ୍ର, ଚଞ୍ଚଳ</td></tr>
+        <tr><td>ନିଦ</td><td>ନିଦ୍ରା, ଶୟନ</td></tr>
+        <tr><td>ପାହିବା</td><td>ରାତି ସରି ସକାଳ ହେବା</td></tr>
+        <tr><td>ବାଛଲ୍ୟ</td><td>ସନ୍ତାନ ପ୍ରତି ମାତାପିତାଙ୍କ ସ୍ନେହ</td></tr>
+        <tr><td>କୋମଳ</td><td>ନରମ, ସୂକ୍ଷ୍ମ</td></tr>
+        <tr><td>ଜନନୀ</td><td>ମାତା, ମାଆ</td></tr>
+        <tr><td>ବ୍ୟଗ୍ର</td><td>ବ୍ୟାକୁଳ, ଚିନ୍ତିତ</td></tr>
+        <tr><td>ପ୍ରଭାତ</td><td>ସକାଳ, ପ୍ରତ୍ୟୁଷ</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: ‘ଉଠିଲୁ ଏଡ଼େ ବେଗି କାହିଁକିରେ’ କବିତାର କବି କିଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ବନମାଳୀ ଦାସ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ଏହି କବିତାରେ କିଏ କାହାକୁ ସମ୍ବୋଧନ କରି କଥା କହୁଛନ୍ତି?</div>
+        <div class="a-text"><b>ଉ:</b> ମାତା ଯଶୋଦା ବାଳକ ଶ୍ରୀକୃଷ୍ଣଙ୍କୁ ସମ୍ବୋଧନ କରି କଥା କହୁଛନ୍ତି।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: ‘ବେଗି’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> ଶୀଘ୍ର ବା ଚଞ୍ଚଳ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: କବିତାଟିରେ କେଉଁ ରସର ପ୍ରାଧାନ୍ୟ ରହିଛି?</div>
+        <div class="a-text"><b>ଉ:</b> ବାଛଲ୍ୟ ରସ (ମାଆଙ୍କର ପୁଅ ପ୍ରତି ଥିବା ସ୍ନେହ ଓ ମମତା)।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ଶ୍ରୀକୃଷ୍ଣ ସକାଳୁ ଶୀଘ୍ର ଉଠିପଡ଼ିଥିବାରୁ ମାତା ଯଶୋଦା କାହିଁକି ବ୍ୟଗ୍ର ହୋଇଥିଲେ?</div>
+        <div class="a-text"><b>ଉ:</b> ରାତି ସେତେବେଳ ପର୍ଯ୍ୟନ୍ତ ସମ୍ପୂର୍ଣ୍ଣ ପାହି ନ ଥିଲା ଏବଂ ଶ୍ରୀକୃଷ୍ଣ ଅତି ଛୋଟ ଥିଲେ। ତାଙ୍କ ନିଦ ପୂରା ହୋଇ ନ ଥିବ ଏବଂ ଦେହ ଅସୁସ୍ଥ ହୋଇପାରେ ବୋଲି ଭାବି ମାତା ଯଶୋଦା ସ୍ନେହବଶତଃ ବ୍ୟଗ୍ର ହୋଇଥିଲେ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ‘ଉଠିଲୁ ଏଡ଼େ ବେଗି କାହିଁକିରେ’ କବିତାରୁ ମାଆଙ୍କ ମମତା ବିଷୟରେ କ’ଣ ଜଣାପଡ଼େ?</div>
+        <div class="a-text"><b>ଉ:</b> ଏହି କବିତାରୁ ଜଣାପଡ଼େ ଯେ ମାଆ ସର୍ବଦା ନିଜ ସନ୍ତାନର ସୁଖ, ଶାନ୍ତି ଓ ଆରାମ ବିଷୟରେ ଚିନ୍ତା କରନ୍ତି। ସନ୍ତାନ ଶୀଘ୍ର ଉଠିଗଲେ ମଧ୍ୟ ମାଆ ସ୍ନେହରେ ତାଙ୍କୁ ଆଉ ଟିକେ ଶୋଇଯିବାକୁ କୁହନ୍ତି।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. ‘ଉଠିଲୁ ଏଡ଼େ ବେଗି କାହିଁକିରେ’ କବିତାଟି କିଏ ରଚନା କରିଛନ୍ତି?</b><br>
+        (କ) ମଧୁସୂଦନ ରାଓ &nbsp; (ଖ) ବନମାଳୀ ଦାସ<br>
+        (ଗ) ଜଗନ୍ନାଥ ଦାସ &nbsp; (ଘ) ଗୋପବନ୍ଧୁ ଦାସ
+      </div>
+      <div class="mcq-box">
+        <b>୨. ‘ବେଗି’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ଶୀଘ୍ର &nbsp; (ଖ) ଧୀରେ / ବିଳମ୍ବ<br>
+        (ଗ) ଚଞ୍ଚଳ &nbsp; (ଘ) ତୁରନ୍ତ
+      </div>
+      <div class="mcq-box">
+        <b>୩. କବିତାରେ ମାଆ ଯଶୋଦା କାହାକୁ ଉଠିବାରୁ ବାରଣ କରୁଛନ୍ତି?</b><br>
+        (କ) ବଳରାମଙ୍କୁ &nbsp; (ଖ) ଶ୍ରୀକୃଷ୍ଣଙ୍କୁ<br>
+        (ଗ) ସୁଦାମାଙ୍କୁ &nbsp; (ଘ) ଅର୍ଜୁନଙ୍କୁ
+      </div>
+      <div class="mcq-box">
+        <b>୪. ‘ପ୍ରଭାତ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କ’ଣ?</b><br>
+        (କ) ସକାଳ &nbsp; (ଖ) ସନ୍ଧ୍ୟା / ପ୍ରଦୋଷ<br>
+        (ଗ) ଦିନ &nbsp; (ଘ) ମଧ୍ୟାହ୍ନ
+      </div>
+
+      <div class="heading green">🔹 ବିପରୀତ ଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ବେଗି</b> × ବିଳମ୍ବ / ଧୀରେ &nbsp;|&nbsp; <b>କୋମଳ</b> × କଠୋର</li>
+        <li><b>ପ୍ରଭାତ</b> × ସନ୍ଧ୍ୟା &nbsp;|&nbsp; <b>ଉଠିବା</b> × ଶୋଇବା</li>
+        <li><b>ରାତି</b> × ଦିନ &nbsp;|&nbsp; <b>ଅନ୍ଧାର</b> × ଆଲୋକ</li>
+      </ul>
+
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
+      <ul class="notes-list">
+        <li>୧. (ଖ) ବନମାଳୀ ଦାସ</li>
+        <li>୨. (ଖ) ଧୀରେ / ବିଳମ୍ବ</li>
+        <li>୩. (ଖ) ଶ୍ରୀକୃଷ୍ଣଙ୍କୁ</li>
+        <li>୪. (ଖ) ସନ୍ଧ୍ୟା / ପ୍ରଦୋଷ</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      var target = document.getElementById(id);
+      if (target) target.style.display = 'block';
+    }
+
+    var currentSize = 16;
+    function changeFont(delta) {
+      currentSize = Math.min(26, Math.max(12, currentSize + delta));
+      document.body.style.fontSize = currentSize + 'px';
+    }
+
+    showSection('notes');
+  </script>
+
+</body>
+</html>
