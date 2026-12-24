@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & matching */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* Quote box */
+  .quote-box {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 8px 12px;
+    margin: 8px 0;
+    font-style: italic;
+    line-height: 1.7;
+    border-radius: 0 8px 8px 0;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୨. ବର୍ଷା (ପଦ୍ୟ) — ଭକ୍ତକବି ମଧୁସୂଦନ ରାଓ / ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ବର୍ଷା (ପଦ୍ୟ)।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ଗ୍ରୀଷ୍ମର ପ୍ରଚଣ୍ଡ ତାପ ପରେ ବର୍ଷା ଋତୁର ଆଗମନ, ପ୍ରକୃତିର ସବୁଜିମା, କୃଷକମାନଙ୍କର ଆନନ୍ଦ ଏବଂ ଜୀବଜଗତର ସୁରକ୍ଷା।</li>
+      </ul>
+
+      <div class="heading green">🟢 କବିତାର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ପ୍ରବଳ ଗ୍ରୀଷ୍ମରେ ଧରିତ୍ରୀ ତପ୍ତ ଓ ଶୁଷ୍କ ହୋଇଯାଏ। ନଦୀ, ନାଳ ଓ ପୋଖରୀ ଶୁଖିଯାଏ ଏବଂ ଜୀବଜନ୍ତୁ ପାଣି ପାଇଁ ବ୍ୟାକୁଳ ହୁଅନ୍ତି।</li>
+        <li>ଏହି ସମୟରେ ଆକାଶରେ କଳା ମେଘ ଘୋଟିଆସେ, ବିଜୁଳି ଚମକେ ଓ ଘଡ଼ଘଡ଼ି ଶବ୍ଦ ଶୁଭେ।</li>
+        <li>ବର୍ଷା ହେବା ଫଳରେ ଶୁଖିଲା ମାଟି ଭିଜିଯାଏ, ଗଛଲତା ସବୁଜ ହୋଇଉଠେ ଏବଂ ଚାରିଆଡ଼େ ଶୀତଳ ପବନ ବହେ।</li>
+        <li>କୃଷକମାନେ ଆନନ୍ଦ ମନରେ ଚାଷ କାମ ଆରମ୍ଭ କରନ୍ତି। ନଦୀନାଳ ଜଳରେ ପୂର୍ଣ୍ଣ ହୋଇଉଠେ।</li>
+        <li>ବର୍ଷା ଜୀବଜଗତ ପାଇଁ ଆଶୀର୍ବାଦ ଓ ଜୀବନଦାୟିନୀ ଅଟେ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ତପ୍ତ</td><td>ଉତ୍ତପ୍ତ, ଗରମ</td></tr>
+        <tr><td>ଧରା / ଧରିତ୍ରୀ</td><td>ପୃଥିବୀ, ଭୂମି</td></tr>
+        <tr><td>ବାରି</td><td>ଜଳ, ପାଣି</td></tr>
+        <tr><td>ନୀରଦ / ଜଳଦ</td><td>ମେଘ, ବାଦଲ</td></tr>
+        <tr><td>ସୌଦାମିନୀ</td><td>ବିଜୁଳି, ବିଦ୍ୟୁତ୍</td></tr>
+        <tr><td>ଶ୍ୟାମଳ</td><td>ସବୁଜ, ହରିତ୍</td></tr>
+        <tr><td>ତରୁ</td><td>ଗଛ, ବୃକ୍ଷ</td></tr>
+        <tr><td>କୃଷକ</td><td>ଚାଷୀ</td></tr>
+        <tr><td>ଜୀବନଦାୟିନୀ</td><td>ଜୀବନ ଦେଉଥିବା</td></tr>
+        <tr><td>ବ୍ୟାକୁଳ</td><td>ଅଧୀର, ଅସ୍ଥିର</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: କେଉଁ ଋତୁ ପରେ ବର୍ଷା ଋତୁର ଆଗମନ ହୁଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଗ୍ରୀଷ୍ମ ଋତୁ ପରେ ବର୍ଷା ଋତୁର ଆଗମନ ହୁଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ବର୍ଷା ହେବା ପୂର୍ବରୁ ଆକାଶରେ କ’ଣ ଦେଖାଯାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଆକାଶରେ କଳା ମେଘ ଘୋଟିଆସେ ଏବଂ ବିଜୁଳି ଚମକେ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: ବର୍ଷା ହେଲେ କାହାର ମନ ଆନନ୍ଦରେ ଭରିଯାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> କୃଷକ, ପଶୁପକ୍ଷୀ ଏବଂ ସମଗ୍ର ଜୀବଜଗତର ମନ ଆନନ୍ଦରେ ଭରିଯାଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: ‘ବାରି’ ଓ ‘ଜଳଦ’ ଶବ୍ଦର ଅର୍ଥ ଲେଖ।</div>
+        <div class="a-text"><b>ଉ:</b> ବାରି — ଜଳ, ଜଳଦ — ମେଘ।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ଗ୍ରୀଷ୍ମର ପ୍ରକୋପ ପରେ ବର୍ଷା ଆସିଲେ ପ୍ରକୃତିରେ କିପରି ପରିବର୍ତ୍ତନ ଘଟେ?</div>
+        <div class="a-text"><b>ଉ:</b> ବର୍ଷା ଆସିଲେ ତପ୍ତ ଧରିତ୍ରୀ ଶୀତଳ ହୁଏ। ଶୁଖିଲା ଗଛଲତା ଓ ଘାସ ସବୁଜ ହୋଇଉଠେ। ନଦୀ, ନାଳ, ପୋଖରୀ ଜଳରେ ପୂର୍ଣ୍ଣ ହୁଏ ଏବଂ ଚାରିଆଡ଼େ ଶାନ୍ତି ଓ ସବୁଜିମା ଖେଳିଯାଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ବର୍ଷାକୁ କୃଷକମାନଙ୍କ ବନ୍ଧୁ ବା ଆଶୀର୍ବାଦ କାହିଁକି କୁହାଯାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଆମ ଦେଶର ଚାଷ ମୁଖ୍ୟତଃ ବର୍ଷା ଜଳ ଉପରେ ନିର୍ଭରଶୀଳ। ବର୍ଷା ହେଲେ କ୍ଷେତରେ ପାଣି ଜମେ, କୃଷକମାନେ ଧାନ ଓ ଅନ୍ୟାନ୍ୟ ଫସଲ ଚାଷ କରନ୍ତି ଏବଂ ଭଲ ଫସଲ ଅମଳ କରି ଜୀବିକା ନିର୍ବାହ କରନ୍ତି। ତେଣୁ ବର୍ଷାକୁ କୃଷକମାନଙ୍କ ବନ୍ଧୁ କୁହାଯାଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୭: ବର୍ଷା ଅଭାବ ହେଲେ କ’ଣ ଅସୁବିଧା ହୁଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ବର୍ଷା ଅଭାବ ହେଲେ ମରୁଡ଼ି ପଡ଼େ, ଫସଲ ନଷ୍ଟ ହୁଏ, ନଦୀନାଳ ଓ କୂଅ ପୋଖରୀ ଶୁଖିଯାଏ ଏବଂ ମଣିଷ ଓ ପଶୁପକ୍ଷୀମାନେ ପାନୀୟ ଜଳ ଓ ଖାଦ୍ୟ ଅଭାବରେ କଷ୍ଟ ପାଆନ୍ତି।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. ‘ଜଳଦ’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</b><br>
+        (କ) ପବନ &nbsp; (ଖ) ମେଘ &nbsp; (ଗ) ସୂର୍ଯ୍ୟ &nbsp; (ଘ) ପର୍ବତ
+      </div>
+      <div class="mcq-box">
+        <b>୨. ‘ସୌଦାମିନୀ’ କାହାର ପ୍ରତିଶବ୍ଦ?</b><br>
+        (କ) ବର୍ଷା &nbsp; (ଖ) ବିଜୁଳି &nbsp; (ଗ) ନଦୀ &nbsp; (ଘ) ପୃଥିବୀ
+      </div>
+      <div class="mcq-box">
+        <b>୩. ବର୍ଷା ଋତୁରେ ଚାରିଆଡ଼ କିପରି ଦିଶେ?</b><br>
+        (କ) ଶୁଷ୍କ &nbsp; (ଖ) ଶ୍ୟାମଳ &nbsp; (ଗ) ଧୂସର &nbsp; (ଘ) ତପ୍ତ
+      </div>
+      <div class="mcq-box">
+        <b>୪. ‘ତପ୍ତ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ଉଷ୍ଣ &nbsp; (ଖ) ଶୀତଳ &nbsp; (ଗ) କଠିନ &nbsp; (ଘ) ନରମ
+      </div>
+      <div class="mcq-box">
+        <b>୫. ବର୍ଷା ଅଭାବ ହେଲେ କେଉଁ ପ୍ରାକୃତିକ ବିପର୍ଯ୍ୟୟ ଘଟେ?</b><br>
+        (କ) ବନ୍ୟା &nbsp; (ଖ) ମରୁଡ଼ି &nbsp; (ଗ) ବାତ୍ୟା &nbsp; (ଘ) ଭୂମିକମ୍ପ
+      </div>
+
+      <div class="heading green">🔹 ବିପରୀତ ଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ତପ୍ତ</b> × ଶୀତଳ &nbsp;|&nbsp; <b>ଶୁଷ୍କ</b> × ଆର୍ଦ୍ର / ସିକ୍ତ</li>
+        <li><b>ଆଗମନ</b> × ପ୍ରତ୍ୟାଗମନ &nbsp;|&nbsp; <b>ଆନନ୍ଦ</b> × ବିଷାଦ / ଦୁଃଖ</li>
+        <li><b>ପୂର୍ଣ୍ଣ</b> × ଶୂନ୍ୟ &nbsp;|&nbsp; <b>ସୁଖ</b> × ଦୁଃଖ</li>
+      </ul>
+
+      <div class="heading">🔹 ପ୍ରତିଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ମେଘ:</b> ଜଳଦ, ନୀରଦ, ଘନ, ବାଦଲ</li>
+        <li><b>ଜଳ:</b> ବାରି, ନୀର, ସଲିଳ, ପାନୀୟ</li>
+        <li><b>ପୃଥିବୀ:</b> ଧରା, ଧରିତ୍ରୀ, ମହୀ, ବସୁନ୍ଧରା</li>
+      </ul>
+
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
+      <ul class="notes-list">
+        <li>୧. (ଖ) ମେଘ</li>
+        <li>୨. (ଖ) ବିଜୁଳି</li>
+        <li>୩. (ଖ) ଶ୍ୟାମଳ</li>
+        <li>୪. (ଖ) ଶୀତଳ</li>
+        <li>୫. (ଖ) ମରୁଡ଼ି</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      var target = document.getElementById(id);
+      if (target) target.style.display = 'block';
+    }
+
+    var currentSize = 16;
+    function changeFont(delta) {
+      currentSize = Math.min(26, Math.max(12, currentSize + delta));
+      document.body.style.fontSize = currentSize + 'px';
+    }
+
+    showSection('notes');
+  </script>
+
+</body>
+</html>
