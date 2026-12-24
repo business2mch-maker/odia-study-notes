@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୪. ଠକି ବସିଲେ ଥାକିଯିବ — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ଠକି ବସିଲେ ଥାକିଯିବ।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ଅଳସୁଆମି ତ୍ୟାଗ କରି ପରିଶ୍ରମୀ ହେବା, ସମୟର ସଦୁପଯୋଗ କରିବା ଏବଂ ସଚ୍ଚୋଟ ଭାବରେ ନିଜ କର୍ତ୍ତବ୍ୟ ସମ୍ପାଦନ କରିବାର ଶିକ୍ଷା।</li>
+      </ul>
+
+      <div class="heading green">🟢 ପାଠର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ଜୀବନରେ ଉନ୍ନତି କରିବାକୁ ହେଲେ କଠିନ ପରିଶ୍ରମ ଓ ନିରନ୍ତର ଚେଷ୍ଟା ଅତ୍ୟନ୍ତ ଆବଶ୍ୟକ।</li>
+        <li>ଯେଉଁ ବ୍ୟକ୍ତି ଅଳସୁଆ ହୋଇ କାମକୁ ଟାଳିଦିଏ ବା ଅନ୍ୟକୁ ଠକି କାମ କରିବାକୁ ଚାହେଁ, ସେ ଶେଷରେ ନିଜେ ହିଁ ଥାକିଯାଏ ଏବଂ କ୍ଷତିଗ୍ରସ୍ତ ହୁଏ।</li>
+        <li>ସମୟ କାହା ପାଇଁ ଅପେକ୍ଷା କରେ ନାହିଁ; ଥରେ ଚାଲିଗଲେ ଆଉ ଫେରିଆସେ ନାହିଁ।</li>
+        <li>କାମକୁ ଛୋଟ ବା ବଡ଼ ନ ଭାବି ଶ୍ରଦ୍ଧା ଓ ନିଷ୍ଠାର ସହ କଲେ ସଫଳତା ମିଳିଥାଏ।</li>
+        <li>ଏହି ପାଠ ଆମକୁ ଶିଖାଏ ଯେ ଆଜିର କାମ କାଲି ଉପରେ ନ ଛାଡ଼ି ସଠିକ୍ ସମୟରେ ଶେଷ କରିବା ଉଚିତ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ଠକିବା</td><td>କପଟ କରିବା, ପ୍ରତାରଣା କରିବା, କାମରୁ ପଳାଇବା</td></tr>
+        <tr><td>ଥାକିବା</td><td>କ୍ଳାନ୍ତ ହେବା, ହାରିଯିବା, କ୍ଷତିଗ୍ରସ୍ତ ହେବା</td></tr>
+        <tr><td>ଅଳସୁଆ</td><td>କାମ କରିବାକୁ ଇଚ୍ଛା ନ ଥିବା ବ୍ୟକ୍ତି</td></tr>
+        <tr><td>ପରିଶ୍ରମ</td><td>କଠିନ କାମ, ଉଦ୍ୟମ</td></tr>
+        <tr><td>ସଦୁପଯୋଗ</td><td>ଭଲ ଭାବରେ ବ୍ୟବହାର କରିବା</td></tr>
+        <tr><td>ନିଷ୍ଠା</td><td>ଏକାଗ୍ରତା, ଶ୍ରଦ୍ଧା, ବିଶ୍ୱାସ</td></tr>
+        <tr><td>କର୍ତ୍ତବ୍ୟ</td><td>ଯାହା କରିବା ଉଚିତ</td></tr>
+        <tr><td>ଉନ୍ନତି</td><td>ଆଗକୁ ବଢ଼ିବା, ପ୍ରଗତି</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: ‘ଠକି ବସିଲେ ଥାକିଯିବ’ — ଏହାର ଅର୍ଥ କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> କାମକୁ ଠକି ଅଳସୁଆ ହୋଇ ବସିରହିଲେ ଜୀବନରେ ଆଗକୁ ବଢ଼ି ହୁଏ ନାହିଁ ଏବଂ ଶେଷରେ ନିଜକୁ ପଛରେ ପଡ଼ି କଷ୍ଟ ପାଇବାକୁ ପଡ଼େ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ସଫଳତା ପାଇବାର ମୂଳମନ୍ତ୍ର କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> କଠିନ ପରିଶ୍ରମ, ନିଷ୍ଠା ଏବଂ ସମୟର ସଦୁପଯୋଗ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: କାହା ପାଇଁ ସମୟ ଅପେକ୍ଷା କରେ ନାହିଁ?</div>
+        <div class="a-text"><b>ଉ:</b> ସମୟ କାହା ପାଇଁ ମଧ୍ୟ ଅପେକ୍ଷା କରେ ନାହିଁ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: ‘ଥାକିବା’ ଶବ୍ଦର ଅର୍ଥ ଲେଖ।</div>
+        <div class="a-text"><b>ଉ:</b> କ୍ଳାନ୍ତ ହେବା ବା ପଛରେ ପଡ଼ିଯିବା।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ଅଳସୁଆମିର ପରିଣାମ କ’ଣ ହୁଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଅଳସୁଆମି ଯୋଗୁଁ କାମ ବଢ଼ିଯାଏ ଏବଂ ସଠିକ୍ ସମୟରେ ଶେଷ ହୋଇପାରେ ନାହିଁ। ଏହାଦ୍ୱାରା ମଣିଷ ଜୀବନରେ ପଛରେ ପଡ଼ିଯାଏ ଏବଂ ସଫଳତାଠାରୁ ଦୂରେଇ ଯାଏ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ଛାତ୍ରଛାତ୍ରୀମାନେ ଏହି ପାଠରୁ କ’ଣ ଶିକ୍ଷା ଲାଭ କରିପାରିବେ?</div>
+        <div class="a-text"><b>ଉ:</b> ଛାତ୍ରଛାତ୍ରୀମାନେ ଏହି ପାଠରୁ ଶିକ୍ଷା ଲାଭ କରିପାରିବେ ଯେ ପାଠପଢ଼ା ଓ ଅନ୍ୟାନ୍ୟ କାମକୁ ନ ଠକି, ଅଳସୁଆମି ତ୍ୟାଗ କରି ନିୟମିତ ଅଭ୍ୟାସ ଓ ପରିଶ୍ରମ କଲେ ଜୀବନରେ ନିଶ୍ଚୟ ସଫଳତା ମିଳେ।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. ଜୀବନରେ ଉନ୍ନତି କରିବାକୁ ହେଲେ କ’ଣ ଆବଶ୍ୟକ?</b><br>
+        (କ) ଅଳସୁଆମି &nbsp; (ଖ) କଠିନ ପରିଶ୍ରମ<br>
+        (ଗ) ଠକାମି &nbsp; (ଘ) ଶୋଇରହିବା
+      </div>
+      <div class="mcq-box">
+        <b>୨. କାମକୁ ଠକି ବସିରହିଲେ କ’ଣ ହୁଏ?</b><br>
+        (କ) ଥାକିଯିବାକୁ ପଡ଼େ &nbsp; (ଖ) ବଡ଼ ଲୋକ ହୁଏ<br>
+        (ଗ) ଧନୀ ହୁଏ &nbsp; (ଘ) ଶାନ୍ତି ମିଳେ
+      </div>
+      <div class="mcq-box">
+        <b>୩. ‘ପରିଶ୍ରମୀ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ଚତୁର &nbsp; (ଖ) ଅଳସୁଆ<br>
+        (ଗ) ସଚ୍ଚୋଟ &nbsp; (ଘ) ଦୟାଳୁ
+      </div>
+      <div class="mcq-box">
+        <b>୪. ‘ସଦୁପଯୋଗ’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</b><br>
+        (କ) ଖରାପ ବ୍ୟବହାର &nbsp; (ଖ) ଭଲ ଭାବରେ ବ୍ୟବହାର<br>
+        (ଗ) ନଷ୍ଟ କରିବା &nbsp; (ଘ) ଅପଚୟ କରିବା
+      </div>
+
+      <div class="heading green">🔹 ବିପରୀତ ଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ପରିଶ୍ରମୀ</b> × ଅଳସୁଆ &nbsp;|&nbsp; <b>ଉନ୍ନତି</b> × ଅବନତି</li>
+        <li><b>ସଦୁପଯୋଗ</b> × ଅପବ୍ୟବହାର &nbsp;|&nbsp; <b>ସଫଳତା</b> × ବିଫଳତା</li>
+        <li><b>ଆଜି</b> × କାଲି &nbsp;|&nbsp; <b>ସତ୍ୟ</b> × ମିଥ୍ୟା</li>
+      </ul>
+
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
+      <ul class="notes-list">
+        <li>୧. (ଖ) କଠିନ ପରିଶ୍ରମ</li>
+        <li>୨. (କ) ଥାକିଯିବାକୁ ପଡ଼େ</li>
+        <li>୩. (ଖ) ଅଳସୁଆ</li>
+        <li>୪. (ଖ) ଭଲ ଭାବରେ ବ୍ୟବହାର</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      var target = document.getElementById(id);
+      if (target) target.style.display = 'block';
+    }
+
+    var currentSize = 16;
+    function changeFont(delta) {
+      currentSize = Math.min(26, Math.max(12, currentSize + delta));
+      document.body.style.fontSize = currentSize + 'px';
+    }
+
+    showSection('notes');
+  </script>
+
+</body>
+</html>
