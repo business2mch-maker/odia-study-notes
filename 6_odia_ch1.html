@@ -1,39 +1,259 @@
 <!DOCTYPE html>
-<html>
+<html lang="or">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
-  body { font-family: sans-serif; margin: 12px; background: #ffffff; color: #222222; line-height: 1.6; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
   .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.15em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 12px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Word meaning table */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.95em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
 </style>
 </head>
 <body>
 
-  <!-- SECTION 1: STUDY MATERIAL -->
-  <div id="notes" class="section">
-    <h3>୧. ଜନ୍ମଭୂମି (ପଦ୍ୟ) - ମଧୁସୂଦନ ରାଓ</h3>
-    <p>ଏଠାରେ ପାଠ୍ୟ ସାମଗ୍ରୀ / ସାରାଂଶ ଲେଖନ୍ତୁ।</p>
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
   </div>
 
-  <!-- SECTION 2: Q&A -->
-  <div id="qa" class="section">
-    <h3>ପ୍ରଶ୍ନୋତ୍ତର</h3>
-    <p><b>ପ୍ର:</b> ଜନ୍ମଭୂମି କବିତାର କବି କିଏ?<br><b>ଉ:</b> ମଧୁସୂଦନ ରାଓ।</p>
-  </div>
+  <div class="notebook-card" id="content-area">
 
-  <!-- SECTION 3: EXTRA MATERIAL -->
-  <div id="extra" class="section">
-    <h3>ଅଧିକ ସାମଗ୍ରୀ</h3>
-    <p>ଏଠାରେ ଅତିରିକ୍ତ ଅଭ୍ୟାସ ପ୍ରଶ୍ନ ଲେଖନ୍ତୁ।</p>
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୧. ଜନ୍ମଭୂମି (ପଦ୍ୟ) — ଭକ୍ତକବି ମଧୁସୂଦନ ରାଓ</div>
+
+      <div class="heading">🔵 କବି ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>କବିଙ୍କ ନାମ:</b> ଭକ୍ତକବି ମଧୁସୂଦନ ରାଓ (ଜନ୍ମ: ୧୮୫୩, ମୃତ୍ୟୁ: ୧୯୧୨)।</li>
+        <li><b>ପରିଚୟ:</b> ଓଡ଼ିଆ ସାହିତ୍ୟରେ ସେ ଶିଶୁ ସାହିତ୍ୟର ଜନକ ଏବଂ ଭକ୍ତକବି ଭାବେ ପରିଚିତ।</li>
+        <li><b>ପ୍ରମୁଖ ରଚନା:</b> ବର୍ଣ୍ଣବୋଧ, ବାଳବୋଧ, ଶିଶୁବୋଧ, କବିତାବଳୀ, କୁସୁମାଞ୍ଜଳି, ଛାନ୍ଦମାଳା ଇତ୍ୟାଦି।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ନିଜ ଜନ୍ମଭୂମିର ମହିମା, ସୌନ୍ଦର୍ଯ୍ୟ ଏବଂ ମାତୃଭୂମି ପ୍ରତି ଥିବା ଅତୁଟ ଭକ୍ତି ଓ ପ୍ରେମ।</li>
+      </ul>
+
+      <div class="heading green">🟢 କବିତାର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>କବି ନିଜ ଜନ୍ମଭୂମିକୁ ସ୍ୱର୍ଗଠାରୁ ମଧ୍ୟ ଶ୍ରେଷ୍ଠ ଓ ପବିତ୍ର ବୋଲି ବର୍ଣ୍ଣନା କରିଛନ୍ତି।</li>
+        <li>ଯେଉଁ ମାଟିରେ ଆମେ ଜନ୍ମ ନେଇଛେ, ଖେଳି ବୁଲି ବଡ଼ ହୋଇଛେ ଏବଂ ଯାହାର ଅନ୍ନ, ଜଳ ଓ ବାୟୁ ଗ୍ରହଣ କରି ବଞ୍ଚିଛେ, ସେହି ଜନ୍ମଭୂମି ଆମର ମାତା ସଦୃଶ।</li>
+        <li>ଜନ୍ମଭୂମିର ନଦୀ, ପର୍ବତ, ବନଭୂମି, ସବୁଜ ଶସ୍ୟକ୍ଷେତ୍ର ଏବଂ ସୁନ୍ଦର ପ୍ରକୃତି ଆମ ମନରେ ଶାନ୍ତି ଓ ଆନନ୍ଦ ଭରିଦିଏ।</li>
+        <li>ପ୍ରତ୍ୟେକ ସନ୍ତାନର କର୍ତ୍ତବ୍ୟ ହେଉଛି ନିଜ ଜନ୍ମଭୂମିକୁ ଭଲ ପାଇବା, ତାର ସେବା କରିବା ଏବଂ ତାର ଗୌରବ ବଢ଼ାଇବା।</li>
+        <li>ଶେଷରେ କବି ପ୍ରାର୍ଥନା କରିଛନ୍ତି ଯେ ତାଙ୍କ ଜୀବନ ଜନ୍ମଭୂମିର ସେବା ଓ କଲ୍ୟାଣରେ ବିନିଯୋଗ ହେଉ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ଜନ୍ମଭୂମି</td><td>ଯେଉଁ ଦେଶ ବା ମାଟିରେ ଜନ୍ମ ହୋଇଛେ</td></tr>
+        <tr><td>ଜନନୀ</td><td>ମାତା, ମାଆ</td></tr>
+        <tr><td>ସ୍ୱର୍ଗାଦପି ଗରୀୟସୀ</td><td>ସ୍ୱର୍ଗଠାରୁ ମଧ୍ୟ ଶ୍ରେଷ୍ଠ</td></tr>
+        <tr><td>ପାଦପ</td><td>ଗଛ, ବୃକ୍ଷ</td></tr>
+        <tr><td>ନିର୍ମଳ</td><td>ପରିଷ୍କାର, ସ୍ୱଚ୍ଛ</td></tr>
+        <tr><td>ମଳୟ</td><td>ଶୀତଳ ଓ ସୁଗନ୍ଧିତ ପବନ</td></tr>
+        <tr><td>ବନ୍ଦନା</td><td>ସ୍ତୁତି, ପ୍ରଣାମ</td></tr>
+        <tr><td>ସେବା</td><td>ପରିଚର୍ଯ୍ୟା, ଉପକାର</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: 'ଜନ୍ମଭୂମି' କବିତାର କବି କିଏ?</div>
+        <div class="a-text">ଉ: ଭକ୍ତକବି ମଧୁସୂଦନ ରାଓ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ମଧୁସୂଦନ ରାଓ କେଉଁ ଉପାଧିରେ ପରିଚିତ?</div>
+        <div class="a-text">ଉ: ଭକ୍ତକବି।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: କାହାକୁ ସ୍ୱର୍ଗଠାରୁ ମଧ୍ୟ ଶ୍ରେଷ୍ଠ ବୋଲି କୁହାଯାଇଛି?</div>
+        <div class="a-text">ଉ: ଜନନୀ ଏବଂ ଜନ୍ମଭୂମିକୁ ସ୍ୱର୍ଗଠାରୁ ମଧ୍ୟ ଶ୍ରେଷ୍ଠ ବୋଲି କୁହାଯାଇଛି।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: ମଧୁସୂଦନ ରାଓଙ୍କର ଏକ ପ୍ରସିଦ୍ଧ ଶିଶୁ ଶିକ୍ଷା ପୁସ୍ତକର ନାମ ଲେଖ।</div>
+        <div class="a-text">ଉ: ବର୍ଣ୍ଣବୋଧ।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ଜନ୍ମଭୂମି ଆମକୁ କିପରି ପାଳନ କରିଥାଏ?</div>
+        <div class="a-text">ଉ: ଜନ୍ମଭୂମି ଆମକୁ ମାଆ ପରି ସ୍ନେହରେ ପାଳନ କରେ। ଆମେ ତାର ମାଟିରେ ଜନ୍ମ ହୋଇ ବଢ଼ିଥାଉ, ତାର ଅନ୍ନ ଓ ଫଳ ଖାଇଥାଉ, ନିର୍ମଳ ଜଳ ପିଇଥାଉ ଏବଂ ଶୁଦ୍ଧ ବାୟୁ ଗ୍ରହଣ କରି ଜୀବନ ଧାରଣ କରିଥାଉ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ଜନ୍ମଭୂମି ପ୍ରତି ଆମର କର୍ତ୍ତବ୍ୟ କ'ଣ ହେବା ଉଚିତ?</div>
+        <div class="a-text">ଉ: ଜନ୍ମଭୂମି ପ୍ରତି ଆମର କର୍ତ୍ତବ୍ୟ ହେଉଛି ତାକୁ ସର୍ବଦା ଭଲ ପାଇବା, ତାର ପ୍ରକୃତି ଓ ପରିବେଶକୁ ରକ୍ଷା କରିବା, ନିଜର ଭଲ କାମ ଦ୍ୱାରା ତାର ଗୌରବ ବୃଦ୍ଧି କରିବା ଏବଂ ଆବଶ୍ୟକ ସ୍ଥଳେ ଦେଶ ସେବା ପାଇଁ ନିଜକୁ ଉତ୍ସର୍ଗ କରିବା।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୭: କବି ଜନ୍ମଭୂମିକୁ କାହିଁକି ବନ୍ଦନା କରିଛନ୍ତି?</div>
+        <div class="a-text">ଉ: ଜନ୍ମଭୂମିର ଅତୁଳନୀୟ ପ୍ରାକୃତିକ ସୌନ୍ଦର୍ଯ୍ୟ, ଶାନ୍ତ ପରିବେଶ ଏବଂ ମାତୃସୁଲଭ ସ୍ନେହ ଓ ତ୍ୟାଗ ପାଇଁ କବି ତାକୁ କୃତଜ୍ଞତା ଜଣାଇ ବନ୍ଦନା କରିଛନ୍ତି।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ଅଭ୍ୟାସ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. 'ବର୍ଣ୍ଣବୋଧ' ପୁସ୍ତକର ରଚୟିତା କିଏ?</b><br>
+        (କ) ଫକୀର ମୋହନ ସେନାପତି &nbsp; (ଖ) ମଧୁସୂଦନ ରାଓ<br>
+        (ଗ) ଗୋପବନ୍ଧୁ ଦାସ &nbsp; (ଘ) ରାଧାନାଥ ରାୟ
+      </div>
+      <div class="mcq-box">
+        <b>୨. ମଧୁସୂଦନ ରାଓଙ୍କ ଜନ୍ମ କେଉଁ ମସିହାରେ ହୋଇଥିଲା?</b><br>
+        (କ) ୧୮୪୩ &nbsp; (ଖ) ୧୮୫୩ &nbsp; (ଗ) ୧୮୬୩ &nbsp; (ଘ) ୧୮୭୩
+      </div>
+      <div class="mcq-box">
+        <b>୩. 'ଜନନୀ' ଶବ୍ଦର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ପିତା &nbsp; (ଖ) ଭଗିନୀ &nbsp; (ଗ) ମାତା &nbsp; (ଘ) ସଖୀ
+      </div>
+      <div class="mcq-box">
+        <b>୪. 'ନିର୍ମଳ' ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କ'ଣ?</b><br>
+        (କ) ସ୍ୱଚ୍ଛ &nbsp; (ଖ) ମଳିନ &nbsp; (ଗ) ଶୀତଳ &nbsp; (ଘ) ସୁନ୍ଦର
+      </div>
+      <div class="mcq-box">
+        <b>୫. ଜନ୍ମଭୂମି କାହାଠାରୁ ମଧ୍ୟ ଶ୍ରେଷ୍ଠ ଅଟେ?</b><br>
+        (କ) ସ୍ୱର୍ଗଠାରୁ &nbsp; (ଖ) ଆକାଶଠାରୁ &nbsp; (ଗ) ସମୁଦ୍ରଠାରୁ &nbsp; (ଘ) ପର୍ବତଠାରୁ
+      </div>
+
+      <div class="heading green">🔹 ବିପରୀତ ଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ଜନ୍ମ</b> × ମୃତ୍ୟୁ &nbsp;|&nbsp; <b>ସ୍ୱର୍ଗ</b> × ନରକ</li>
+        <li><b>ନିର୍ମଳ</b> × ମଳିନ &nbsp;|&nbsp; <b>ଶାନ୍ତି</b> × ଅଶାନ୍ତି</li>
+        <li><b>ପ୍ରେମ</b> × ଘୃଣା &nbsp;|&nbsp; <b>ସୁନ୍ଦର</b> × ଅସୁନ୍ଦର</li>
+      </ul>
+
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
+      <ul class="notes-list">
+        <li>୧. (ଖ) ମଧୁସୂଦନ ରାଓ</li>
+        <li>୨. (ଖ) ୧୮୫୩</li>
+        <li>୩. (ଗ) ମାତା</li>
+        <li>୪. (ଖ) ମଳିନ</li>
+        <li>୫. (କ) ସ୍ୱର୍ଗଠାରୁ</li>
+      </ul>
+    </div>
+
   </div>
 
   <script>
+    // Called by your native Sketchware buttons
     function showSection(id) {
       document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
       var target = document.getElementById(id);
       if (target) target.style.display = 'block';
     }
+
+    // Font size A- / A+ control
+    var currentSize = 16;
+    function changeFont(delta) {
+      currentSize = Math.min(26, Math.max(12, currentSize + delta));
+      document.body.style.fontSize = currentSize + 'px';
+    }
+
+    // Show Study Material by default
     showSection('notes');
   </script>
 
