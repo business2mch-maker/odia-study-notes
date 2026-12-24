@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୧୩. ବୃକ୍ଷଲତା ଆମର ବନ୍ଧୁ (ଗଦ୍ୟ) — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ବୃକ୍ଷଲତା ଆମର ବନ୍ଧୁ।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ମାନବ ଜୀବନ ଏବଂ ପରିବେଶ ସୁରକ୍ଷାରେ ଗଛଲତାର ଅତୁଳନୀୟ ଭୂମିକା, ବୃକ୍ଷରୋପଣର ଆବଶ୍ୟକତା ଏବଂ ଜଙ୍ଗଲ ସଂରକ୍ଷଣର ବାର୍ତ୍ତା।</li>
+      </ul>
+
+      <div class="heading green">🟢 ପାଠର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ବୃକ୍ଷଲତା ଆମର ପ୍ରକୃତ ବନ୍ଧୁ, କାରଣ ସେମାନେ ନିଃସ୍ୱାର୍ଥ ଭାବରେ ଆମକୁ ଜୀବନ ଧାରଣ ପାଇଁ ଆବଶ୍ୟକୀୟ ପ୍ରତ୍ୟେକ ଉପାଦାନ ଯୋଗାଇ ଦିଅନ୍ତି।</li>
+        <li>ଗଛ ଆମକୁ ଅମ୍ଳଜାନ (ପ୍ରାଣବାୟୁ) ଦେଇଥାଏ ଏବଂ ବାୟୁମଣ୍ଡଳରୁ ବିଷାକ୍ତ ଅଙ୍ଗାରକାମ୍ଳ ଗ୍ୟାସ୍ ଶୋଷି ନେଇ ପରିବେଶକୁ ଶୁଦ୍ଧ ରଖେ।</li>
+        <li>ବୃକ୍ଷଲତାରୁ ଆମେ ଖାଦ୍ୟ (ଫଳ, ପନିପରିବା, ଶସ୍ୟ), ଔଷଧ, କାଠ, ଛାଇ, ଫୁଲ ଏବଂ ପଶୁପକ୍ଷୀଙ୍କ ପାଇଁ ଆଶ୍ରୟ ପାଇଥାଉ।</li>
+        <li>ଗଛ ବର୍ଷା କରାଇବାରେ ସାହାଯ୍ୟ କରେ, ମୃତ୍ତିକା କ୍ଷୟ ରୋଧ କରେ ଏବଂ ବନ୍ୟା-ମରୁଡ଼ି ପରି ପ୍ରାକୃତିକ ବିପର୍ଯ୍ୟୟରୁ ଆମକୁ ରକ୍ଷା କରେ।</li>
+        <li>ଆଜିକାଲି ଅବାଧ ଗଛ କଟା ଯୋଗୁଁ ପରିବେଶ ପ୍ରଦୂଷିତ ହେଉଛି ଓ ଉତ୍ତାପ ବଢ଼ୁଛି। ତେଣୁ ଆମେ ଗଛ ନ କାଟି ଅଧିକରୁ ଅଧିକ ବୃକ୍ଷରୋପଣ କରିବା ଓ ତାହାର ଯତ୍ନ ନେବା ଉଚିତ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ବୃକ୍ଷଲତା</td><td>ଗଛ ଓ ଲତା</td></tr>
+        <tr><td>ନିଃସ୍ୱାର୍ଥ</td><td>କୌଣସି ସ୍ୱାର୍ଥ ନ ରଖି</td></tr>
+        <tr><td>ପ୍ରାଣବାୟୁ</td><td>ଅମ୍ଳଜାନ (ଯାହା ବିନା ଜୀବ ବଞ୍ଚିପାରେ ନାହିଁ)</td></tr>
+        <tr><td>ମୃତ୍ତିକା କ୍ଷୟ</td><td>ବର୍ଷା ବା ପବନରେ ମାଟି ଧୋଇ ହୋଇଯିବା</td></tr>
+        <tr><td>ସଂରକ୍ଷଣ</td><td>ସୁରକ୍ଷା ଓ ଯତ୍ନ ନେବା</td></tr>
+        <tr><td>ପ୍ରଦୂଷଣ</td><td>ବାୟୁ, ଜଳ ବା ମାଟି ଦୂଷିତ ହେବା</td></tr>
+        <tr><td>ଆଶ୍ରୟ</td><td>ରହିବାର ସ୍ଥାନ</td></tr>
+        <tr><td>ଔଷଧୀୟ</td><td>ଔଷଧ ତିଆରିରେ ବ୍ୟବହୃତ</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: ବୃକ୍ଷଲତାଙ୍କୁ ଆମର ପ୍ରକୃତ ବନ୍ଧୁ କାହିଁକି କୁହାଯାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ସେମାନେ ନିଃସ୍ୱାର୍ଥ ଭାବରେ ଆମକୁ ଅମ୍ଳଜାନ, ଖାଦ୍ୟ, ଛାଇ, କାଠ, ଔଷଧ ଓ ଆଶ୍ରୟ ଯୋଗାଇ ଦିଅନ୍ତି।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ଗଛ ଆମକୁ କେଉଁ ପ୍ରାଣବାୟୁ ଦେଇଥାଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଅମ୍ଳଜାନ (Oxygen)।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: ଗଛ ବାୟୁମଣ୍ଡଳରୁ କେଉଁ ଗ୍ୟାସ୍ ଶୋଷି ନିଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଅଙ୍ଗାରକାମ୍ଳ ଗ୍ୟାସ୍ (Carbon dioxide)।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: ‘ମୃତ୍ତିକା କ୍ଷୟ’ ଅର୍ଥ କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> ବର୍ଷା ପାଣି ବା ପବନ ଦ୍ୱାରା ଉପରିସ୍ଥ ଉର୍ବର ମାଟି ଧୋଇ ହୋଇଯିବା।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ବୃକ୍ଷଲତା ପରିବେଶକୁ କିପରି ସୁରକ୍ଷା ଦିଅନ୍ତି?</div>
+        <div class="a-text"><b>ଉ:</b> ବୃକ୍ଷଲତା ବାୟୁମଣ୍ଡଳରୁ ଅଙ୍ଗାରକାମ୍ଳ ଶୋଷି ଅମ୍ଳଜାନ ଛାଡ଼ନ୍ତି, ଯାହା ଫଳରେ ବାୟୁ ଶୁଦ୍ଧ ରହେ। ଗଛର ଚେର ମାଟିକୁ ଜାବୁଡ଼ି ଧରି ମୃତ୍ତିକା କ୍ଷୟ ରୋଧ କରେ। ଏହାସହ ଗଛ ବର୍ଷା କରାଇବାରେ ସାହାଯ୍ୟ କରେ ଏବଂ ପୃଥିବୀର ଉତ୍ତାପ ନିୟନ୍ତ୍ରଣରେ ରଖେ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ଅବାଧ ଗଛ କଟା ଦ୍ୱାରା କ’ଣ କ୍ଷତି ହେଉଛି? ଆମେ କ’ଣ କରିବା ଉଚିତ?</div>
+        <div class="a-text"><b>ଉ:</b> ଅବାଧ ଗଛ କଟା ଯୋଗୁଁ ବାୟୁ ପ୍ରଦୂଷଣ ବଢ଼ୁଛି, ଉତ୍ତାପ ବୃଦ୍ଧି ପାଉଛି, ବର୍ଷା ଅନିୟମିତ ହେଉଛି ଏବଂ ବନ୍ୟା-ମରୁଡ଼ି ପରି ବିପର୍ଯ୍ୟୟ ଦେଖାଦେଉଛି। ତେଣୁ ଆମେ ଗଛ କାଟିବା ବନ୍ଦ କରି ଅଧିକରୁ ଅଧିକ ବୃକ୍ଷରୋପଣ କରିବା ଏବଂ ତାର ଯତ୍ନ ନେବା ଉଚିତ।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. ଗଛ ଆମକୁ କେଉଁ ଗ୍ୟାସ୍ ପ୍ରଦାନ କରେ?</b><br>
+        (କ) ଅଙ୍ଗାରକାମ୍ଳ &nbsp; (ଖ) ଅମ୍ଳଜାନ<br>
+        (ଗ) ନାଇଟ୍ରୋଜେନ୍ &nbsp; (ଘ) ହାଇଡ୍ରୋଜେନ୍
+      </div>
+      <div class="mcq-box">
+        <b>୨. ‘ବୃକ୍ଷ’ ଶବ୍ଦର ସମାନାର୍ଥକ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ନଦୀ &nbsp; (ଖ) ପାଦପ / ତରୁ<br>
+        (ଗ) ପର୍ବତ &nbsp; (ଘ) ଆକାଶ
+      </div>
+      <div class="mcq-box">
+        <b>୩. ‘ବନ୍ଧୁ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କ’ଣ?</b><br>
+        (କ) ମିତ୍ର &nbsp; (ଖ) ଶତ୍ରୁ<br>
+        (ଗ) ସଖା &nbsp; (ଘ) ଭାଇ
+      </div>
+      <div class="mcq-box">
+        <b>୪. ଗଛର ଚେର ମାଟିକୁ ଜାବୁଡ଼ି ଧରି କେଉଁଟି ରୋଧ କରେ?</b><br>
+        (କ) ମୃତ୍ତିକା କ୍ଷୟ &nbsp; (ଖ) ବାୟୁ ପ୍ରବାହ<br>
+        (ଗ) ସୂର୍ଯ୍ୟକିରଣ &nbsp; (ଘ) ବର୍ଷା
+      </div>
+
+      <div class="heading green">🔹 ବିପରୀତ ଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ବନ୍ଧୁ</b> × ଶତ୍ରୁ &nbsp;|&nbsp; <b>ଶୁଦ୍ଧ</b> × ଅଶୁଦ୍ଧ</li>
+        <li><b>ସଂରକ୍ଷଣ</b> × ଧ୍ୱଂସ / ନଷ୍ଟ &nbsp;|&nbsp; <b>ଉପକାର</b> × ଅପକାର</li>
+        <li><b>ଜୀବନ</b> × ମୃତ୍ୟୁ &nbsp;|&nbsp; <b>ଛାଇ</b> × ଖରା</li>
+      </ul>
+
+      <div class="heading">🔹 ପ୍ରତିଶବ୍ଦ</div>
+      <ul class="notes-list">
+        <li><b>ବୃକ୍ଷ:</b> ଗଛ, ତରୁ, ପାଦପ, ବିଟପୀ</li>
+        <li><b>ବନ୍ଧୁ:</b> ମିତ୍ର, ସଖା, ସୁହୃଦ</li>
+        <li><b>ବାୟୁ:</b> ପବନ, ସମୀର, ଅନିଳ</li>
+      </ul>
+
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
+      <ul class="notes-list">
+        <li>୧. (ଖ) ଅମ୍ଳଜାନ</li>
+        <li>୨. (ଖ) ପାଦପ / ତରୁ</li>
+        <li>୩. (ଖ) ଶତ୍ରୁ</li>
+        <li>୪. (କ) ମୃତ୍ତିକା କ୍ଷୟ</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      var target = document.getElementById(id);
+      if (target) target.style.display = 'block';
+    }
