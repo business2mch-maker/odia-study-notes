@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 12px;
+    background-color: #f4f7fb;
+    color: #222;
+    font-size: 16px;
+  }
+
+  /* Font size control bar */
+  .toolbar {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  .toolbar button {
+    background: #ffffff;
+    border: 1px solid #d0d7e2;
+    border-radius: 6px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #2563eb;
+    cursor: pointer;
+  }
+
+  /* Notebook ruled card container */
+  .notebook-card {
+    background-color: #ffffff;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      #ffffff,
+      #ffffff 33px,
+      #e6eef8 34px
+    );
+    border: 1px solid #dce5f0;
+    border-radius: 12px;
+    padding: 14px 16px 20px 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    line-height: 34px;
+  }
+
+  .section { display: none; }
+
+  /* Colored section headings */
+  .heading {
+    font-size: 1.12em;
+    font-weight: bold;
+    color: #d95d1a;
+    margin: 14px 0 6px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .heading.blue { color: #1d4ed8; }
+  .heading.green { color: #15803d; }
+  .heading.purple { color: #7e22ce; }
+
+  ul.notes-list {
+    margin: 0 0 12px 0;
+    padding-left: 20px;
+  }
+  ul.notes-list li {
+    margin-bottom: 4px;
+  }
+
+  /* Tables for word meaning & details */
+  table.word-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    margin: 8px 0 14px 0;
+    font-size: 0.94em;
+  }
+  table.word-table th, table.word-table td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 10px;
+    text-align: left;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  table.word-table th {
+    background: #eff6ff;
+    color: #1e3a8a;
+  }
+
+  /* Q&A styling */
+  .qa-item {
+    margin-bottom: 12px;
+  }
+  .q-text {
+    font-weight: bold;
+    color: #0f172a;
+  }
+  .a-text {
+    color: #334155;
+  }
+
+  /* MCQ box */
+  .mcq-box {
+    margin-bottom: 12px;
+    padding-left: 4px;
+  }
+</style>
+</head>
+<body>
+
+  <!-- Font Size Controls -->
+  <div class="toolbar">
+    <button onclick="changeFont(-2)">A−</button>
+    <button onclick="changeFont(2)">A+</button>
+  </div>
+
+  <div class="notebook-card" id="content-area">
+
+    <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
+    <div id="notes" class="section">
+      <div class="heading blue">📘 ୧୦. ତିନୋଟି ବର (ଗପ / ଗଦ୍ୟ) — ପାଠ୍ୟ ସାମଗ୍ରୀ</div>
+
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
+      <ul class="notes-list">
+        <li><b>ପାଠର ନାମ:</b> ତିନୋଟି ବର।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ଲୋଭ, କ୍ରୋଧ ଏବଂ ଅବିବେକୀ ନିଷ୍ପତ୍ତିର ପରିଣାମ। ବୁଦ୍ଧି ଓ ବିବେକର ସହ କାମ ନ କଲେ ସୁବର୍ଣ୍ଣ ସୁଯୋଗ ମଧ୍ୟ କିପରି ହାତଛଡ଼ା ହୋଇଯାଏ, ତାହା ଏହି ଗପରୁ ଶିଖିବାକୁ ମିଳେ।</li>
+      </ul>
+
+      <div class="heading green">🟢 ଗପର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
+      <ul class="notes-list">
+        <li>ଏହି ଶିକ୍ଷଣୀୟ ଗପରେ ଜଣେ ବ୍ୟକ୍ତି (କିମ୍ବା ଦମ୍ପତି) ଭଲ କାମ ବା ତପସ୍ୟା/ସେବା ବଳରେ ତିନୋଟି ବର ମାଗିବାର ସୁଯୋଗ ପାଆନ୍ତି।</li>
+        <li>କିନ୍ତୁ ସେମାନେ ଭାବିଚିନ୍ତି ଓ ବୁଦ୍ଧି ଖଟାଇ ବର ମାଗିବା ବଦଳରେ ଅବିବେକୀ ଓ କ୍ରୋଧବଶତଃ ପ୍ରଥମ ବରଟି ନଷ୍ଟ କରିଦିଅନ୍ତି।</li>
+        <li>ପ୍ରଥମ ବରର ଭୁଲ୍ ସୁଧାରିବାକୁ ଯାଇ ଦ୍ୱିତୀୟ ବରଟି ଖର୍ଚ୍ଚ ହୁଏ ଏବଂ ଶେଷରେ ପରିସ୍ଥିତିକୁ ପୂର୍ବ ଅବସ୍ଥାକୁ ଫେରାଇ ଆଣିବା ପାଇଁ ତୃତୀୟ ବରଟି ବ୍ୟବହାର କରିବାକୁ ପଡ଼େ।</li>
+        <li>ଫଳରେ ତିନୋଟି ବର ମିଳିଥିଲେ ମଧ୍ୟ ସେମାନେ କୌଣସି ପ୍ରକୃତ ଲାଭ ପାଇପାରନ୍ତି ନାହିଁ।</li>
+        <li>ଏହି ଗପ ଆମକୁ ଶିଖାଏ ଯେ ଯେକୌଣସି ବଡ଼ ନିଷ୍ପତ୍ତି ନେବା ପୂର୍ବରୁ ଧୈର୍ଯ୍ୟ ଓ ବିବେକର ସହ ଭାବିବା ଉଚିତ ଏବଂ କ୍ରୋଧ ବା ଲୋଭରେ କୌଣସି କାମ କରିବା ଅନୁଚିତ।</li>
+      </ul>
+
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
+      <table class="word-table">
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ବର</td><td>ଆଶୀର୍ବାଦ, ଇଚ୍ଛା ପୂରଣର ସୁଯୋଗ</td></tr>
+        <tr><td>ବିବେକ</td><td>ଭଲ-ମନ୍ଦ ବିଚାର କରିବାର ବୁଦ୍ଧି</td></tr>
+        <tr><td>ଅବିବେକୀ</td><td>ଭଲ-ମନ୍ଦ ନ ଭାବି କାମ କରୁଥିବା</td></tr>
+        <tr><td>ଧୈର୍ଯ୍ୟ</td><td>ସହିଷ୍ଣୁତା, ଶାନ୍ତ ରହିବାର ଗୁଣ</td></tr>
+        <tr><td>ସୁଯୋଗ</td><td>ଭଲ ଅବସର</td></tr>
+        <tr><td>କ୍ରୋଧ</td><td>ରାଗ</td></tr>
+        <tr><td>ପରିଣାମ</td><td>ଫଳାଫଳ</td></tr>
+        <tr><td>ଅନୁତାପ</td><td>ଭୁଲ୍ ପାଇଁ ମନସ୍ତାପ ବା ଦୁଃଖ କରିବା</td></tr>
+      </table>
+    </div>
+
+    <!-- ================= SECTION 2: Q&A ================= -->
+    <div id="qa" class="section">
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
+
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୧: ‘ବର’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> ଆଶୀର୍ବାଦ ବା ଇଚ୍ଛା ପୂରଣର ସୁଯୋଗ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୨: ଗପଟିରେ ମୋଟ କେତୋଟି ବର ମିଳିଥିଲା?</div>
+        <div class="a-text"><b>ଉ:</b> ତିନୋଟି ବର ମିଳିଥିଲା।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୩: ତିନୋଟି ବର ମିଳିବା ସତ୍ତ୍ୱେ ସେମାନେ କାହିଁକି ଲାଭବାନ ହୋଇପାରିଲେ ନାହିଁ?</div>
+        <div class="a-text"><b>ଉ:</b> ଭାବିଚିନ୍ତି ଓ ବୁଦ୍ଧି ଖଟାଇ ବର ନ ମାଗିବାରୁ ଏବଂ କ୍ରୋଧ/ଅବିବେକରେ ବରଗୁଡ଼ିକ ନଷ୍ଟ କରିଦେବାରୁ।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୪: କୌଣସି ନିଷ୍ପତ୍ତି ନେବା ପୂର୍ବରୁ ଆମର କ’ଣ ରହିବା ଉଚିତ?</div>
+        <div class="a-text"><b>ଉ:</b> ଧୈର୍ଯ୍ୟ ଓ ବିବେକ ରହିବା ଉଚିତ।</div>
+      </div>
+
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୫: ତିନୋଟି ବର କିପରି ନଷ୍ଟ ହୋଇଗଲା?</div>
+        <div class="a-text"><b>ଉ:</b> ପ୍ରଥମ ବରଟି ବିନା ବିଚାରରେ ଓ କ୍ରୋଧ/ଅବିବେକରେ ମଗାଯିବାରୁ ଅସୁବିଧା ସୃଷ୍ଟି ହେଲା। ସେହି ଅସୁବିଧା ଦୂର କରିବା ପାଇଁ ଦ୍ୱିତୀୟ ଓ ତୃତୀୟ ବର ବ୍ୟବହାର କରିବାକୁ ପଡ଼ିଲା। ଫଳରେ ତିନୋଟି ଯାକ ବର ବ୍ୟର୍ଥ ହୋଇଗଲା।</div>
+      </div>
+      <div class="qa-item">
+        <div class="q-text">ପ୍ର ୬: ‘ତିନୋଟି ବର’ ଗପରୁ ଆମେ କ’ଣ ଶିକ୍ଷା ପାଉ?</div>
+        <div class="a-text"><b>ଉ:</b> ଏହି ଗପରୁ ଆମେ ଶିକ୍ଷା ପାଉ ଯେ ଜୀବନରେ ଯେକୌଣସି ସୁଯୋଗ ମିଳିଲେ ଲୋଭ କିମ୍ବା କ୍ରୋଧର ବଶବର୍ତ୍ତୀ ନ ହୋଇ ଧୈର୍ଯ୍ୟ, ବୁଦ୍ଧି ଓ ବିବେକର ସହ ନିଷ୍ପତ୍ତି ନେବା ଉଚିତ। ନଚେତ୍ ପରେ ଅନୁତାପ କରିବାକୁ ପଡ଼େ।</div>
+      </div>
+    </div>
+
+    <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
+    <div id="extra" class="section">
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
+
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
+      <div class="mcq-box">
+        <b>୧. ‘ବିବେକ’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</b><br>
+        (କ) ରାଗ &nbsp; (ଖ) ଭଲ-ମନ୍ଦ ବିଚାର କରିବାର ବୁଦ୍ଧି<br>
+        (ଗ) ଲୋଭ &nbsp; (ଘ) ଅଳସୁଆମି
+      </div>
+      <div class="mcq-box">
+        <b>୨. ‘ଧୈର୍ଯ୍ୟ’ ଶବ୍ଦର ବିପରୀତ ଶବ୍ଦ କେଉଁଟି?</b><br>
+        (କ) ଶାନ୍ତି &nbsp; (ଖ) ଅଧୈର୍ଯ୍ୟ<br>
+        (ଗ) ସତ୍ୟ &nbsp; (ଘ) ବୁଦ୍ଧି
+      </div>
+      <div class="mcq-box">
+        <b>୩. ‘କ୍ରୋଧ’ ଶବ୍ଦର ସ
