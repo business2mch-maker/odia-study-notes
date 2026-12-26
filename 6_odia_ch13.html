@@ -239,8 +239,24 @@
   </div>
 
   <script>
+    var currentFontSize = 16;
+
+    function changeFont(delta) {
+      currentFontSize = Math.max(12, Math.min(24, currentFontSize + delta));
+      document.getElementById('content-area').style.fontSize = currentFontSize + 'px';
+    }
+
     function showSection(id) {
-      document.querySelectorAll('.section').forEach(el => el.style.display = 'none');
+      document.querySelectorAll('.section').forEach(function(el) {
+        el.style.display = 'none';
+      });
       var target = document.getElementById(id);
       if (target) target.style.display = 'block';
     }
+
+    // Show Study Material by default when the page loads
+    showSection('notes');
+  </script>
+
+</body>
+</html>
