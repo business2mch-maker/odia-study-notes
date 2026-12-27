@@ -97,7 +97,6 @@
     margin-top: 8px;
   }
   .section { display: none; }
-  .section.active { display: block; }
   .footer {
     text-align: center;
     font-size: 12px;
@@ -114,7 +113,7 @@
   <div class="unit-badge">इकाई - 4</div>
   <h2 class="ch-title">25. स्वच्छता ही सेवा है</h2>
 
-  <div id="sec-notes" class="section active">
+  <div id="notes" class="section">
     <h3 class="sec-heading blue">अध्ययन सामग्री एवं शब्दार्थ</h3>
     <ul>
       <li><b>उद्देश्य (Theme):</b> व्यक्तिगत और सार्वजनिक स्वच्छता के महत्व को समझना, कूड़ा-कचरा सही जगह (कूड़ेदान) पर डालने की आदत विकसित करना तथा स्वस्थ समाज के निर्माण में योगदान देना।</li>
@@ -136,7 +135,7 @@
     </table>
   </div>
 
-  <div id="sec-qa" class="section">
+  <div id="qa" class="section">
     <h3 class="sec-heading green">पाठ्यपुस्तक प्रश्नोत्तर (Q&amp;A)</h3>
 
     <h4 class="sub-head">चर्चा एवं अभ्यास</h4>
@@ -158,7 +157,7 @@
     </div>
   </div>
 
-  <div id="sec-extra" class="section">
+  <div id="extra" class="section">
     <h3 class="sec-heading purple">अतिरिक्त अभ्यास (MCQs)</h3>
     <div class="mcq-box"><b>1. 'कूड़ेदान' शब्द का अंग्रेजी अर्थ क्या है?</b><br>(a) Garden (b) Dustbin (c) School (d) Room</div>
     <div class="mcq-box"><b>2. 'स्वास्थ्य' शब्द का ओड़िया अर्थ क्या है?</b><br>(क) ରୋଗ (ख) ଅଳିଆ (ग) ସ୍ୱାସ୍ଥ୍ୟ (घ) କର୍ତ୍ତବ୍ୟ</div>
@@ -171,16 +170,16 @@
 <div class="footer">@ Odia Study Mate • कक्षा 6 हिन्दी कलिका</div>
 
 <script>
-function showSection(sec) {
-  var sections = document.querySelectorAll('.section');
-  for (var i = 0; i < sections.length; i++) {
-    sections[i].classList.remove('active');
+  function showSection(id) {
+    document.querySelectorAll('.section').forEach(function(el) {
+      el.style.display = 'none';
+    });
+    var target = document.getElementById(id);
+    if (target) target.style.display = 'block';
   }
-  var target = document.getElementById('sec-' + sec);
-  if (target) {
-    target.classList.add('active');
-  }
-}
+
+  // Show Study Material by default when the page loads
+  showSection('notes');
 </script>
 
 </body>
