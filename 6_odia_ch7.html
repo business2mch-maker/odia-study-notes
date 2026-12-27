@@ -6,15 +6,13 @@
 <style>
   * { box-sizing: border-box; }
   body {
-    font-family: sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Oriya", sans-serif;
     margin: 0;
     padding: 12px;
     background-color: #f4f7fb;
     color: #222;
     font-size: 16px;
   }
-
-  /* Font size control bar */
   .toolbar {
     display: flex;
     justify-content: flex-end;
@@ -31,8 +29,6 @@
     color: #2563eb;
     cursor: pointer;
   }
-
-  /* Notebook ruled card container */
   .notebook-card {
     background-color: #ffffff;
     background-image: repeating-linear-gradient(
@@ -47,32 +43,18 @@
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
     line-height: 34px;
   }
-
   .section { display: none; }
-
-  /* Colored section headings */
   .heading {
     font-size: 1.12em;
     font-weight: bold;
     color: #d95d1a;
     margin: 14px 0 6px 0;
-    display: flex;
-    align-items: center;
-    gap: 6px;
   }
   .heading.blue { color: #1d4ed8; }
   .heading.green { color: #15803d; }
   .heading.purple { color: #7e22ce; }
-
-  ul.notes-list {
-    margin: 0 0 12px 0;
-    padding-left: 20px;
-  }
-  ul.notes-list li {
-    margin-bottom: 4px;
-  }
-
-  /* Tables for word meaning & details */
+  ul.notes-list { margin: 0 0 12px 0; padding-left: 20px; }
+  ul.notes-list li { margin-bottom: 4px; }
   table.word-table {
     width: 100%;
     border-collapse: collapse;
@@ -85,37 +67,18 @@
     padding: 6px 10px;
     text-align: left;
     line-height: 1.5;
-    vertical-align: top;
   }
-  table.word-table th {
-    background: #eff6ff;
-    color: #1e3a8a;
-  }
-
-  /* Q&A styling */
-  .qa-item {
-    margin-bottom: 12px;
-  }
-  .q-text {
-    font-weight: bold;
-    color: #0f172a;
-  }
-  .a-text {
-    color: #334155;
-  }
-
-  /* MCQ box */
-  .mcq-box {
-    margin-bottom: 12px;
-    padding-left: 4px;
-  }
+  table.word-table th { background: #eff6ff; color: #1e3a8a; }
+  .qa-item { margin-bottom: 12px; }
+  .q-text { font-weight: bold; color: #0f172a; }
+  .a-text { color: #334155; }
+  .mcq-box { margin-bottom: 12px; padding-left: 4px; }
 </style>
 </head>
 <body>
 
-  <!-- Font Size Controls -->
   <div class="toolbar">
-    <button onclick="changeFont(-2)">A</button>
+    <button onclick="changeFont(-2)">A−</button>
     <button onclick="changeFont(2)">A+</button>
   </div>
 
@@ -123,105 +86,86 @@
 
     <!-- ================= SECTION 1: STUDY MATERIAL ================= -->
     <div id="notes" class="section">
-      <div class="heading blue"> .  ()   </div>
+      <div class="heading blue">📘 ୭. ଉତ୍କଳ ସନ୍ତାନ (ପଦ୍ୟ) — ମଧୁସୂଦନ ଦାସ</div>
 
-      <div class="heading">  </div>
+      <div class="heading">🔵 ବିଷୟ ପରିଚୟ</div>
       <ul class="notes-list">
-        <li><b> :</b> </li>
-        <li><b>:</b>      ,       </li>
+        <li><b>ପାଠର ନାମ:</b> ଉତ୍କଳ ସନ୍ତାନ।</li>
+        <li><b>କବି:</b> ଉତ୍କଳ ଗୌରବ ମଧୁସୂଦନ ଦାସ।</li>
+        <li><b>ବିଷୟବସ୍ତୁ:</b> ଓଡ଼ିଆ ଜାତିର ଗୌରବମୟ ଅତୀତ, ପୂର୍ବପୁରୁଷଙ୍କ ବୀରତ୍ୱ ଓ ତ୍ୟାଗକୁ ସ୍ମରଣ କରି ବର୍ତ୍ତମାନର ସନ୍ତାନମାନଙ୍କୁ ସ୍ୱାଭିମାନୀ ଓ କର୍ତ୍ତବ୍ୟନିଷ୍ଠ ହେବାର ଆହ୍ୱାନ।</li>
       </ul>
 
-      <div class="heading green">   ( )</div>
+      <div class="heading green">🟢 ପାଠର ସାରାଂଶ (ମୂଳ ଭାବ)</div>
       <ul class="notes-list">
-        <li>               </li>
-        <li>            </li>
-        <li>, ,     ,      </li>
-        <li>      ,          </li>
+        <li>କବି ଓଡ଼ିଶାର ଯୁବପିଢ଼ି ଓ ସନ୍ତାନମାନଙ୍କୁ ଉତ୍କଳର ଅତୀତ ଗୌରବ ଓ ବୀରତ୍ୱକୁ ମନେ ପକାଇ ଦେଇଛନ୍ତି।</li>
+        <li>ଆମର ପୂର୍ବପୁରୁଷମାନେ ସ୍ୱାଭିମାନ, ସତ୍ୟ ଓ ନ୍ୟାୟ ପାଇଁ ନିଜ ଜୀବନ ଉତ୍ସର୍ଗ କରିଥିଲେ।</li>
+        <li>ଆଳସ୍ୟ ଓ ଭୟ ତ୍ୟାଗ କରି ଦେଶ, ଜାତି ଓ ମାତୃଭାଷାର ଉନ୍ନତି ପାଇଁ ଆଗେଇ ଆସିବାକୁ କବି ଆହ୍ୱାନ ଦେଇଛନ୍ତି।</li>
+        <li>ଏକତା, ସାହସ ଓ ପରିଶ୍ରମ ଦ୍ୱାରା ହିଁ ଉତ୍କଳର ହଜିଯାଇଥିବା ଗୌରବ ପୁଣି ଫେରିଆସିପାରିବ।</li>
       </ul>
 
-      <div class="heading">   </div>
+      <div class="heading">🟠 କଠିନ ଶବ୍ଦର ଅର୍ଥ</div>
       <table class="word-table">
-        <tr><th></th><th></th></tr>
-        <tr><td></td><td> / </td></tr>
-        <tr><td></td><td></td></tr>
-        <tr><td></td><td> / </td></tr>
-        <tr><td></td><td> / </td></tr>
-        <tr><td></td><td></td></tr>
-        <tr><td></td><td></td></tr>
-        <tr><td></td><td></td></tr>
+        <tr><th>ଶବ୍ଦ</th><th>ଅର୍ଥ</th></tr>
+        <tr><td>ଉତ୍କଳ</td><td>ଓଡ଼ିଶା</td></tr>
+        <tr><td>ସନ୍ତାନ</td><td>ପୁତ୍ର / କନ୍ୟା (ଓଡ଼ିଆ ଜାତିର ଲୋକ)</td></tr>
+        <tr><td>ଗୌରବ</td><td>ସମ୍ମାନ / ଯଶ</td></tr>
+        <tr><td>ସ୍ୱାଭିମାନ</td><td>ଆତ୍ମସମ୍ମାନ</td></tr>
+        <tr><td>ଉତ୍ସର୍ଗ</td><td>ଦାନ / ସମର୍ପଣ</td></tr>
+        <tr><td>ଆଳସ୍ୟ</td><td>ଅଳସୁଆମି</td></tr>
       </table>
     </div>
 
     <!-- ================= SECTION 2: Q&A ================= -->
     <div id="qa" class="section">
-      <div class="heading blue">  </div>
+      <div class="heading blue">📘 ଅଭ୍ୟାସ ପ୍ରଶ୍ନୋତ୍ତର</div>
 
-      <div class="heading">   </div>
+      <div class="heading">🔹 ଅତି ସଂକ୍ଷିପ୍ତ ପ୍ରଶ୍ନୋତ୍ତର</div>
       <div class="qa-item">
-        <div class="q-text"> :      ?</div>
-        <div class="a-text"><b>:</b>          </div>
+        <div class="q-text">ପ୍ର ୧: ‘ଉତ୍କଳ ସନ୍ତାନ’ କବିତାର କବି କିଏ?</div>
+        <div class="a-text"><b>ଉ:</b> ଉତ୍କଳ ଗୌରବ ମଧୁସୂଦନ ଦାସ।</div>
       </div>
       <div class="qa-item">
-        <div class="q-text"> :     ?</div>
-        <div class="a-text"><b>:</b>             </div>
+        <div class="q-text">ପ୍ର ୨: ‘ଉତ୍କଳ’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</div>
+        <div class="a-text"><b>ଉ:</b> ଓଡ଼ିଶା।</div>
       </div>
       <div class="qa-item">
-        <div class="q-text"> :     ?</div>
-        <div class="a-text"><b>:</b> </div>
+        <div class="q-text">ପ୍ର ୩: କବି କାହାକୁ ତ୍ୟାଗ କରିବାକୁ କହିଛନ୍ତି?</div>
+        <div class="a-text"><b>ଉ:</b> ଆଳସ୍ୟ ଓ ଭୟକୁ ତ୍ୟାଗ କରିବାକୁ କହିଛନ୍ତି।</div>
       </div>
 
-      <div class="heading green">    </div>
+      <div class="heading green">🔹 ସଂକ୍ଷିପ୍ତ ଓ ଦୀର୍ଘ ପ୍ରଶ୍ନୋତ୍ତର</div>
       <div class="qa-item">
-        <div class="q-text"> :         ?</div>
-        <div class="a-text"><b>:</b>        ,                 </div>
+        <div class="q-text">ପ୍ର ୪: କବି ଓଡ଼ିଆ ସନ୍ତାନମାନଙ୍କୁ କି ବାର୍ତ୍ତା ଦେଇଛନ୍ତି?</div>
+        <div class="a-text"><b>ଉ:</b> କବି ଓଡ଼ିଶାର ଗୌରବମୟ ଅତୀତ ଓ ପୂର୍ବପୁରୁଷଙ୍କ ତ୍ୟାଗକୁ ସ୍ମରଣ କରାଇ ଦେଇଛନ୍ତି। ସେ କହିଛନ୍ତି ଯେ ଆଳସ୍ୟ ତ୍ୟାଗ କରି ଏକତା, ସାହସ ଓ ପରିଶ୍ରମ ବଳରେ ଆମେ ଆମ ମାତୃଭୂମି ଓ ମାତୃଭାଷାର ଉନ୍ନତି କରିବା ଉଚିତ।</div>
       </div>
     </div>
 
     <!-- ================= SECTION 3: EXTRA MATERIAL ================= -->
     <div id="extra" class="section">
-      <div class="heading purple">   (MCQ  )</div>
+      <div class="heading purple">🟣 ଅଧିକ ସାମଗ୍ରୀ (MCQ ଓ ବ୍ୟାକରଣ)</div>
 
-      <div class="heading">   (MCQ)</div>
+      <div class="heading">🔹 ବହୁବିକଳ୍ପୀୟ ପ୍ରଶ୍ନ (MCQ)</div>
       <div class="mcq-box">
-        <b>.    ?</b><br>
-        ()  &nbsp; () <br>
-        ()  &nbsp; () 
+        <b>୧. ‘ଉତ୍କଳ ସନ୍ତାନ’ ପଦ୍ୟର କବି କିଏ?</b><br>
+        (କ) ମଧୁସୂଦନ ରାଓ &nbsp; (ଖ) ମଧୁସୂଦନ ଦାସ<br>
+        (ଗ) ଫକୀର ମୋହନ &nbsp; (ଘ) ଗୋପବନ୍ଧୁ ଦାସ
       </div>
       <div class="mcq-box">
-        <b>.   ?</b><br>
-        ()  &nbsp; () <br>
-        ()  &nbsp; () 
+        <b>୨. ‘ଗୌରବ’ ଶବ୍ଦର ଅର୍ଥ କ’ଣ?</b><br>
+        (କ) ଅପମାନ &nbsp; (ଖ) ସମ୍ମାନ / ଯଶ<br>
+        (ଗ) ଦୁଃଖ &nbsp; (ଘ) ଭୟ
       </div>
       <div class="mcq-box">
-        <b>.     ?</b><br>
-        ()  &nbsp; ()  / <br>
-        ()  &nbsp; () 
-      </div>
-      <div class="mcq-box">
-        <b>.     ?</b><br>
-        ()    &nbsp; ()  <br>
-        ()   &nbsp; ()  
+        <b>୩. ‘ସ୍ୱାଭିମାନ’ର ଅର୍ଥ କ’ଣ?</b><br>
+        (କ) ଆତ୍ମସମ୍ମାନ &nbsp; (ଖ) ଅହଙ୍କାର<br>
+        (ଗ) ଆଳସ୍ୟ &nbsp; (ଘ) ସାହସ
       </div>
 
-      <div class="heading green">  </div>
+      <div class="heading blue">✅ MCQ ଉତ୍ତରମାଳା</div>
       <ul class="notes-list">
-        <li><b></b>   /  &nbsp;|&nbsp; <b></b>  </li>
-        <li><b></b>   &nbsp;|&nbsp; <b></b>  </li>
-      </ul>
-
-      <div class="heading"> </div>
-      <ul class="notes-list">
-        <li><b>:</b> , , , </li>
-        <li><b>:</b> , , , </li>
-        <li><b>:</b> , , </li>
-      </ul>
-
-      <div class="heading blue"> MCQ </div>
-      <ul class="notes-list">
-        <li>. () </li>
-        <li>. () </li>
-        <li>. ()  / </li>
-        <li>. ()   </li>
+        <li>୧. (ଖ) ମଧୁସୂଦନ ଦାସ</li>
+        <li>୨. (ଖ) ସମ୍ମାନ / ଯଶ</li>
+        <li>୩. (କ) ଆତ୍ମସମ୍ମାନ</li>
       </ul>
     </div>
 
@@ -243,7 +187,6 @@
       if (target) target.style.display = 'block';
     }
 
-    // Show Study Material by default when the page loads
     showSection('notes');
   </script>
 
