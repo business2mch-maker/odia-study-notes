@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>24. खेल और खिलाड़ी — कक्षा 6 हिन्दी कलिका</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 12px 12px 48px 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Oriya", sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #1e293b;
+    background-color: #f1f5f9;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  }
+  h2.ch-title {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    color: #1e3a5f;
+    border-left: 4px solid #1e3a5f;
+    padding-left: 10px;
+    line-height: 1.4;
+  }
+  .unit-badge {
+    display: inline-block;
+    font-size: 11.5px;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  h3.sec-heading {
+    margin: 12px 0 6px 0;
+    font-size: 15px;
+    border-bottom: 1.5px solid #e2e8f0;
+    padding-bottom: 4px;
+  }
+  h3.blue { color: #1d4ed8; }
+  h3.green { color: #15803d; }
+  h3.purple { color: #6b21a8; }
+  h4.sub-head {
+    margin: 12px 0 6px 0;
+    font-size: 14px;
+    color: #1e3a5f;
+    background: #e0f2fe;
+    padding: 4px 8px;
+    border-radius: 5px;
+  }
+  ul { margin: 4px 0 8px 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0;
+    font-size: 13.5px;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 8px;
+    text-align: left;
+  }
+  th { background: #1e3a5f; color: #ffffff; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .qa-box {
+    background: #f8fafc;
+    border-left: 3px solid #15803d;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 0 6px 6px 0;
+  }
+  .qa-q { font-weight: bold; color: #0f172a; }
+  .qa-a { color: #334155; margin-top: 3px; }
+  .mcq-box {
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .ans-key {
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    color: #14532d;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  .section { display: none; }
+  .section.active { display: block; }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 16px;
+    padding-top: 10px;
+    border-top: 1px solid #cbd5e1;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="unit-badge">इकाई - 4</div>
+  <h2 class="ch-title">24. खेल और खिलाड़ी</h2>
+
+  <div id="sec-notes" class="section active">
+    <h3 class="sec-heading blue">अध्ययन सामग्री एवं शब्दार्थ</h3>
+    <ul>
+      <li><b>उद्देश्य (Theme):</b> जीवन में खेलों का महत्व, विभिन्न खेलों और खिलाड़ियों की पहचान तथा टीम भावना, अनुशासन और खेल भावना को समझना।</li>
+      <li><b>सारांश:</b> पढ़ाई के साथ-साथ खेलना भी हमारे शारीरिक और मानसिक विकास के लिए बहुत ज़रूरी है। खेल मुख्यतः दो प्रकार के होते हैं—<b>इनडोर (घर के अंदर खेले जाने वाले)</b> जैसे शतरंज, लूडो, कैरम और <b>आउटडोर (मैदान में खेले जाने वाले)</b> जैसे हॉकी, क्रिकेट, फुटबॉल, कबड्डी और खो-खो। एक अच्छा खिलाड़ी हमेशा नियमों का पालन करता है, टीम के साथ मिल-जुलकर खेलता है और हार-जीत को समान भाव से स्वीकार करता है।</li>
+      <li><b>मुख्य बातें:</b>
+        <br>• खेलने से शरीर स्वस्थ, मजबूत और फुर्तीला रहता है।
+        <br>• खेल हमें अनुशासन, सहयोग और नेतृत्व की भावना सिखाते हैं।
+        <br>• खेलते समय ईमानदारी और नियमों का पालन करना सच्ची खेल भावना है।
+      </li>
+    </ul>
+    <table>
+      <tr><th>हिंदी शब्द</th><th>ओड़िया अर्थ (Odia Meaning)</th><th>अंग्रेजी अर्थ</th></tr>
+      <tr><td>खेल</td><td>ଖେଳ</td><td>Game / Sport</td></tr>
+      <tr><td>खिलाड़ी</td><td>ଖେଳାଳି</td><td>Player</td></tr>
+      <tr><td>मैदान</td><td>ପଡ଼ିଆ</td><td>Playground / Field</td></tr>
+      <tr><td>टीम भावना</td><td>ଦଳଗତ ଭାବନା</td><td>Team spirit</td></tr>
+      <tr><td>अनुशासन</td><td>ଶୃଙ୍ଖଳା</td><td>Discipline</td></tr>
+      <tr><td>हार-जीत</td><td>ହାର-ଜିତ୍</td><td>Victory and defeat</td></tr>
+    </table>
+  </div>
+
+  <div id="sec-qa" class="section">
+    <h3 class="sec-heading green">पाठ्यपुस्तक प्रश्नोत्तर (Q&amp;A)</h3>
+
+    <h4 class="sub-head">चर्चा एवं अभ्यास</h4>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 1. खेल हमारे लिए क्यों आवश्यक हैं?</div>
+      <div class="qa-a"><b>उत्तर:</b> खेल हमारे शारीरिक और मानसिक विकास के लिए आवश्यक हैं। इससे शरीर स्वस्थ, मजबूत व फुर्तीला रहता है और मन प्रसन्न होता है।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 2. घर के अंदर (इनडोर) और मैदान में (आउटडोर) खेले जाने वाले दो-दो खेलों के नाम लिखिए।</div>
+      <div class="qa-a"><b>उत्तर:</b><br>• <b>इनडोर खेल:</b> शतरंज, कैरम (या लूडो)।<br>• <b>आउटडोर खेल:</b> क्रिकेट, फुटबॉल (या हॉकी, कबड्डी)।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 3. एक अच्छे खिलाड़ी के क्या गुण होते हैं?</div>
+      <div class="qa-a"><b>उत्तर:</b> एक अच्छा खिलाड़ी अनुशासित, ईमानदार और मेहनती होता है। वह नियमों का पालन करता है, टीम भावना से खेलता है और हारने पर निराश नहीं होता।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 4. सच्ची खेल भावना किसे कहते हैं?</div>
+      <div class="qa-a"><b>उत्तर:</b> ईमानदारी से खेलना, विरोधी खिलाड़ी का सम्मान करना तथा हार और जीत को समान रूप से स्वीकार करना ही सच्ची खेल भावना है।</div>
+    </div>
+  </div>
+
+  <div id="sec-extra" class="section">
+    <h3 class="sec-heading purple">अतिरिक्त अभ्यास (MCQs)</h3>
+    <div class="mcq-box"><b>1. 'खिलाड़ी' शब्द का ओड़िया अर्थ क्या है?</b><br>(क) ପଡ଼ିଆ (ख) ଖେଳାଳି (ग) ଶୃଙ୍ଖଳା (घ) ଖେଳ</div>
+    <div class="mcq-box"><b>2. इनमें से कौन-सा घर के अंदर (इनडोर) खेला जाने वाला खेल है?</b><br>(क) फुटबॉल (ख) हॉकी (ग) शतरंज (घ) कबड्डी</div>
+    <div class="mcq-box"><b>3. 'अनुशासन' शब्द का अंग्रेजी अर्थ क्या है?</b><br>(a) Player (b) Discipline (c) Field (d) Victory</div>
+    <div class="mcq-box"><b>4. एक अच्छे खिलाड़ी को हारने पर क्या करना चाहिए?</b><br>(क) झगड़ा करना चाहिए (ख) खेल छोड़ देना चाहिए (ग) अधिक अभ्यास करके आगे बढ़ना चाहिए (घ) रोना चाहिए</div>
+    <div class="ans-key"><b>उत्तर:</b> 1. (ख) ଖେଳାଳି | 2. (ग) शतरंज | 3. (b) Discipline | 4. (ग) अधिक अभ्यास करके आगे बढ़ना चाहिए</div>
+  </div>
+</div>
+
+<div class="footer">@ Odia Study Mate • कक्षा 6 हिन्दी कलिका</div>
+
+<script>
+function showSection(sec) {
+  var sections = document.querySelectorAll('.section');
+  for (var i = 0; i < sections.length; i++) {
+    sections[i].classList.remove('active');
+  }
+  var target = document.getElementById('sec-' + sec);
+  if (target) {
+    target.classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>
