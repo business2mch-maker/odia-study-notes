@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>8. गिनती सीखें — कक्षा 6 हिन्दी कलिका</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 12px 12px 48px 12px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", "Noto Sans Oriya", sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    color: #1e293b;
+    background-color: #f1f5f9;
+  }
+  .card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 14px;
+    margin-bottom: 14px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+  }
+  h2.ch-title {
+    margin: 0 0 8px 0;
+    font-size: 17px;
+    color: #1e3a5f;
+    border-left: 4px solid #1e3a5f;
+    padding-left: 10px;
+    line-height: 1.4;
+  }
+  .unit-badge {
+    display: inline-block;
+    font-size: 11.5px;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  h3.sec-heading {
+    margin: 12px 0 6px 0;
+    font-size: 15px;
+    border-bottom: 1.5px solid #e2e8f0;
+    padding-bottom: 4px;
+  }
+  h3.blue { color: #1d4ed8; }
+  h3.green { color: #15803d; }
+  h3.purple { color: #6b21a8; }
+  h4.sub-head {
+    margin: 12px 0 6px 0;
+    font-size: 14px;
+    color: #1e3a5f;
+    background: #e0f2fe;
+    padding: 4px 8px;
+    border-radius: 5px;
+  }
+  ul { margin: 4px 0 8px 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px 0;
+    font-size: 13.5px;
+  }
+  th, td {
+    border: 1px solid #cbd5e1;
+    padding: 6px 8px;
+    text-align: left;
+  }
+  th { background: #1e3a5f; color: #ffffff; }
+  tr:nth-child(even) td { background: #f8fafc; }
+  .qa-box {
+    background: #f8fafc;
+    border-left: 3px solid #15803d;
+    padding: 8px 10px;
+    margin-bottom: 8px;
+    border-radius: 0 6px 6px 0;
+  }
+  .qa-q { font-weight: bold; color: #0f172a; }
+  .qa-a { color: #334155; margin-top: 3px; }
+  .mcq-box {
+    margin-bottom: 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px dashed #e2e8f0;
+  }
+  .ans-key {
+    background: #ecfdf5;
+    border: 1px solid #86efac;
+    color: #14532d;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+  .section { display: none; }
+  .section.active { display: block; }
+  .footer {
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+    margin-top: 16px;
+    padding-top: 10px;
+    border-top: 1px solid #cbd5e1;
+  }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="unit-badge">इकाई - 2</div>
+  <h2 class="ch-title">8. गिनती सीखें</h2>
+
+  <div id="sec-notes" class="section active">
+    <h3 class="sec-heading blue">अध्ययन सामग्री एवं संख्या-ज्ञान</h3>
+    <ul>
+      <li><b>उद्देश्य (Theme):</b> हिंदी अंकों (१, २, ३...) और शब्दों (एक, दो, तीन...) में 1 से 20 तक की गिनती सीखना तथा दैनिक जीवन में उसका उपयोग करना।</li>
+    </ul>
+    <table>
+      <tr><th>अंक (Hindi/Eng)</th><th>हिंदी शब्द</th><th>ओड़िया शब्द</th><th>अंक</th><th>हिंदी शब्द</th><th>ओड़िया शब्द</th></tr>
+      <tr><td>१ (1)</td><td>एक</td><td>ଏକ</td><td>११ (11)</td><td>ग्यारह</td><td>ଏଗାର</td></tr>
+      <tr><td>२ (2)</td><td>दो</td><td>ଦୁଇ</td><td>१२ (12)</td><td>बारह</td><td>ବାର</td></tr>
+      <tr><td>३ (3)</td><td>तीन</td><td>ତିନି</td><td>१३ (13)</td><td>तेरह</td><td>ତେର</td></tr>
+      <tr><td>४ (4)</td><td>चार</td><td>ଚାରି</td><td>१४ (14)</td><td>चौदह</td><td>ଚଉଦ</td></tr>
+      <tr><td>५ (5)</td><td>पाँच</td><td>ପାଞ୍ଚ</td><td>१५ (15)</td><td>पंद्रह</td><td>ପନ୍ଦର</td></tr>
+      <tr><td>६ (6)</td><td>छह</td><td>ଛଅ</td><td>१६ (16)</td><td>सोलह</td><td>ଷୋହଳ</td></tr>
+      <tr><td>७ (7)</td><td>सात</td><td>ସାତ</td><td>१७ (17)</td><td>सत्रह</td><td>ସତର</td></tr>
+      <tr><td>८ (8)</td><td>आठ</td><td>ଆଠ</td><td>१८ (18)</td><td>अठारह</td><td>ଅଠର</td></tr>
+      <tr><td>९ (9)</td><td>नौ</td><td>ନଅ</td><td>१९ (19)</td><td>उन्नीस</td><td>ଉଣେଇଶ</td></tr>
+      <tr><td>१० (10)</td><td>दस</td><td>ଦଶ</td><td>२० (20)</td><td>बीस</td><td>କୋଡ଼ିଏ</td></tr>
+    </table>
+    <table>
+      <tr><th>हिंदी शब्द</th><th>ओड़िया अर्थ (Odia Meaning)</th><th>अंग्रेजी अर्थ</th></tr>
+      <tr><td>गिनती</td><td>ଗଣତି / ସଂଖ୍ୟା</td><td>Counting / Numbers</td></tr>
+      <tr><td>अंक</td><td>ଅଙ୍କ</td><td>Digit / Numeral</td></tr>
+      <tr><td>शब्द</td><td>ଶବ୍ଦ</td><td>Word</td></tr>
+    </table>
+  </div>
+
+  <div id="sec-qa" class="section">
+    <h3 class="sec-heading green">पाठ्यपुस्तक प्रश्नोत्तर (Q&amp;A)</h3>
+
+    <h4 class="sub-head">चर्चा एवं अभ्यास</h4>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 1. एक हाथ में कितनी उँगलियाँ होती हैं?</div>
+      <div class="qa-a"><b>उत्तर:</b> एक हाथ में <b>पाँच (५)</b> उँगलियाँ होती हैं।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 2. एक सप्ताह में कितने दिन होते हैं?</div>
+      <div class="qa-a"><b>उत्तर:</b> एक सप्ताह में <b>सात (७)</b> दिन होते हैं।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 3. एक वर्ष में कितने महीने होते हैं?</div>
+      <div class="qa-a"><b>उत्तर:</b> एक वर्ष में <b>बारह (१२)</b> महीने होते हैं।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 4. शब्दों में लिखिए: (क) 9 (ख) 15 (ग) 19 (घ) 20</div>
+      <div class="qa-a"><b>उत्तर:</b> (क) <b>नौ</b>, (ख) <b>पंद्रह</b>, (ग) <b>उन्नीस</b>, (घ) <b>बीस</b>।</div>
+    </div>
+    <div class="qa-box">
+      <div class="qa-q">प्र. 5. हिंदी अंकों में लिखिए: छह, बारह, सोलह, अठारह।</div>
+      <div class="qa-a"><b>उत्तर:</b> <b>६, १२, १६, १८</b>।</div>
+    </div>
+  </div>
+
+  <div id="sec-extra" class="section">
+    <h3 class="sec-heading purple">अतिरिक्त अभ्यास (MCQs)</h3>
+    <div class="mcq-box"><b>1. '14' को हिंदी शब्दों में क्या कहते हैं?</b><br>(क) तेरह (ख) चौदह (ग) पंद्रह (घ) सोलह</div>
+    <div class="mcq-box"><b>2. 'उन्नीस' का अंक रूप क्या है?</b><br>(क) 17 (ख) 18 (ग) 19 (घ) 20</div>
+    <div class="mcq-box"><b>3. एक सप्ताह में कितने दिन होते हैं?</b><br>(क) पाँच (ख) छह (ग) सात (घ) आठ</div>
+    <div class="mcq-box"><b>4. 'ଗଣତି' को हिंदी में क्या कहते हैं?</b><br>(क) वर्ण (ख) गिनती (ग) मात्रा (घ) वाक्य</div>
+    <div class="ans-key"><b>उत्तर:</b> 1. (ख) चौदह | 2. (ग) 19 | 3. (ग) सात | 4. (ख) गिनती</div>
+  </div>
+</div>
+
+<div class="footer">@ Odia Study Mate • कक्षा 6 हिन्दी कलिका</div>
+
+<script>
+function showSection(sec) {
+  var sections = document.querySelectorAll('.section');
+  for (var i = 0; i < sections.length; i++) {
+    sections[i].classList.remove('active');
+  }
+  var target = document.getElementById('sec-' + sec);
+  if (target) {
+    target.classList.add('active');
+  }
+}
+</script>
+
+</body>
+</html>
