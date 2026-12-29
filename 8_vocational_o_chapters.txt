@@ -1,0 +1,10 @@
+୧. ହାଇଡ୍ରୋପୋନିକ୍ସ – ବିନା ମାଟିରେ ଚାଷ (ଭାଗ ୧: ଜୀବଜଗତ ସହ କାର୍ଯ୍ୟ) | 1. Hydroponics – Soil-less Farming (Part 1: Work with Life Forms)
+୨. ପାଳିତ ପ୍ରାଣୀଙ୍କ ଯତ୍ନ ଓ ଖାଦ୍ୟ (ଭାଗ ୧: ଜୀବଜଗତ ସହ କାର୍ଯ୍ୟ) | 2. Care and Feeding of Domestic Animals (Part 1: Work with Life Forms)
+୩. କାଠ ଓ ବାଉଁଶ କାମ (ଭାଗ ୨: ଯନ୍ତ୍ର ଓ ସାମଗ୍ରୀ ସହିତ କାର୍ଯ୍ୟ) | 3. Wood and Bamboo Work (Part 2: Work with Machines and Materials)
+୪. ସ୍ୱୟଂଚାଳିତ ଗୃହ (ଭାଗ ୨: ଯନ୍ତ୍ର ଓ ସାମଗ୍ରୀ ସହିତ କାର୍ଯ୍ୟ) | 4. Automated Home (Part 2: Work with Machines and Materials)
+୫. ଜଳ ପରିଚାଳନା ସମୀକ୍ଷା (ଭାଗ ୩: ମାନବ ସେବାରେ କାର୍ଯ୍ୟ) | 5. Water Management Audit (Part 3: Work in Human Services)
+୬. ବିଜ୍ଞାପନ ପ୍ରସ୍ତୁତି (ଭାଗ ୩: ମାନବ ସେବାରେ କାର୍ଯ୍ୟ) | 6. Creating Advertisements (Part 3: Work in Human Services)
+୭. କୌଶଳ ମେଳାର ଯୋଜନା | 7. Planning a Kaushal Mela
+```[cite: 39]
+
+Each line uses the `|` separator so your `net_chapters` block automatically displays Odia or English based on `app_lang`, and starts with a number followed by `.` so it maps cleanly to **`8_vocational_ch1.html`** through **`8_vocational_ch7.html`** (or `8_kaushal_ch1.html`–`ch7.html`). Commit the file to GitHub and send the next screenshot whenever you're ready!
