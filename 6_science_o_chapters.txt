@@ -10,6 +10,5 @@
 ୧୦. ଉଦ୍ଭିଦରେ ଜୀବନ ପ୍ରକ୍ରିୟା | 10. Life Processes in Plants
 ୧୧. ଆଲୋକ : ଛାୟା ଓ ପ୍ରତିଫଳନ | 11. Light: Shadows and Reflections
 ୧୨. ପୃଥିବୀ, ଚନ୍ଦ୍ର ଓ ସୂର୍ଯ୍ୟ | 12. Earth, Moon, and the Sun
-```[cite: 38, 39]
 
-Each line uses the `|` separator so your `net_chapters` block automatically switches between Odia and English based on `app_lang`, and maps cleanly to **`7_science_ch1.html`** through **`7_science_ch12.html`**. Commit the file to GitHub and send the next subject's screenshot whenever you're ready!
+Each li
