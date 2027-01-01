@@ -11,6 +11,3 @@
 ୧୧. ଆକାଶ : ଚନ୍ଦ୍ର-ସୂର୍ଯ୍ୟଙ୍କ ଗତି ଓ ସମୟ ଗଣନା | 11. Keeping Time with the Skies
 ୧୨. ପ୍ରକୃତିର ସମନ୍ୱୟ | 12. How Nature Works in Harmony
 ୧୩. ଆମ ପୃଥିବୀ : ଜୀବନଧାରଣକାରୀ ଏକ ଅନନ୍ୟ ଗ୍ରହ | 13. Our Home: Earth, a Unique Life-Sustaining Planet
-```[cite: 40]
-
-Each line uses the `|` separator so your `net_chapters` block switches automatically between Odia and English based on `app_lang`, and maps cleanly to **`8_science_ch1.html`** through **`8_science_ch13.html`**. Commit the file to GitHub and send the next screenshot whenever you're ready!
